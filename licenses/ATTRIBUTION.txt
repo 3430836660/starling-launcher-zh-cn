@@ -1,0 +1,6 @@
+Starling 0.9.3 简体中文修订版
+上游 https://github.com/starling-client/starling/tree/v0.9.3
+汉化词表参考 wenrongxx/starling-zh-cn，提交 9ba1f0c
+https://github.com/wenrongxx/starling-zh-cn
+本版对译文、中文字体、显示层和离线 Java 安装作了修改。
+汉化参考仓库的 LICENSE、LICENSE-MIT.txt 及 Noto Sans SC 字体 OFL.txt 随包提供。

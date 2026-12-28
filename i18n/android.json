@@ -1,0 +1,21 @@
+{
+  "Already on the system GPU driver.": "已在使用系统 GPU 驱动。",
+  "Auto": "自动",
+  "Close": "关闭",
+  "Custom GPU driver off: the system driver plays next start.": "自定义 GPU 驱动已关闭：下次启动将使用系统驱动。",
+  "Diagnostic operation failed: %1$s": "诊断操作失败：%1$s",
+  "Diagnostics": "诊断",
+  "Export a report first.": "请先导出报告。",
+  "Export diagnostic ZIP": "导出诊断 ZIP",
+  "Graphics API for the next start": "下次启动使用的图形 API",
+  "No file manager could open the folder. Open the Files app and choose Starling in its menu.": "没有文件管理器能打开该文件夹。请打开“文件”应用，并在其菜单中选择 Starling。",
+  "Preparing report…": "正在准备报告…",
+  "Report exported. Review it before sharing.": "报告已导出。分享前请先查看。",
+  "Reset GPU driver": "重置 GPU 驱动",
+  "Share latest ZIP": "分享最新 ZIP",
+  "Starling did not finish starting last time. Try again, or export a report to send us.": "Starling 上次未能完成启动。请重试，或导出报告发送给我们。",
+  "Starling starts with %1$s next time. If it still fails, try another one.": "下次 Starling 将使用 %1$s 启动。如果仍然失败，请尝试其他选项。",
+  "Try starting the game": "尝试启动游戏",
+  "View latest log": "查看最新日志",
+  "View logs and export a report, even if the game cannot start.": "即使游戏无法启动，也可查看日志并导出报告。"
+}

@@ -1,0 +1,6 @@
+{
+  "World pixels per screen pixel. Below 100% is faster on the GPU.": "World pixels per screen pixel. Below 100% is faster on the GPU.",
+  "sunrise.chat.repeats": " (x%s)",
+  "sunrise.developer_offline.single_player": "离线开发者会话：仅单人游戏。",
+  "sunrise.friends.code_ready": "Your invite code is ready: Game Menu, Play with Friends. Copy it and send it to your friends."
+}
