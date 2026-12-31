@@ -1,7 +1,13 @@
-//! Display-only translation for Starling 0.9.3. Exact matches are looked up
+//! UI translation for Starling 0.9.3. Exact matches are looked up
 //! before both measurement and drawing, following wenrongxx/starling-zh-cn.
-//! No heap, file system, logging or shared mutable scratch buffer.
+//! The separate mod_compat adapter handles native mod selection and reporting.
 #![no_std]
+mod build_zh;
+mod mod_compat;
+mod mirror;
+mod relay;
+mod catalog;
+mod detail;
 use core::{ptr, slice};
 core::arch::global_asm!(include_str!(env!("ZH_ENTRY")));
 static TABLE: &[u8] = include_bytes!(env!("ZH_TABLE"));
@@ -53,14 +59,54 @@ unsafe fn join(out: *mut u8, a: &[u8], b: &[u8], c: &[u8], orig: &[u8]) -> Text 
     Text(out, n)
 }
 
+// This standalone no_std UI segment cannot link libc memcmp.
+#[inline(never)]
+fn is_label(text: &[u8], label: &[u8]) -> bool {
+    if text.len() != label.len() {
+        return false;
+    }
+    for (a, b) in text.iter().zip(label) {
+        if unsafe { ptr::read_volatile(a) } != *b {
+            return false;
+        }
+    }
+    true
+}
+
 #[no_mangle]
-pub unsafe extern "C" fn translate(p: *const u8, n: usize, out: *mut u8) -> Text {
+pub unsafe extern "C" fn translate(p: *const u8, n: usize, out: *mut u8, font_size: f32) -> Text {
     if n == 0 || n > 1024 || p.is_null() {
         return Text(p, n);
     }
     let t = slice::from_raw_parts(p, n);
+    // Card pages share the same sidebar label. Only the page heading uses
+    // size 19 here (s0 is preserved by the text adapter).
+    if (font_size == 19.0 && is_label(t, b"Resource Packs"))
+        || is_label(t, "Sunrise • Tap for versions, description & screenshots".as_bytes())
+        || is_label(t, b"Search mods or paste .smod HTTPS link...")
+        || is_label(t, b"Search mods, or paste .smod HTTPS link...")
+    {
+        mod_compat::bridge(b"\0".as_ptr(), 37, ptr::null_mut());
+    }
     if let Some(z) = find(t) {
         return Text(z.as_ptr(), z.len());
+    }
+    if let Some(z) = build_zh::progress(t, out) {
+        return z;
+    }
+    if t.ends_with(b")") {
+        for (label, zh) in [
+            ("Download Mods (", "下载模组（"),
+            ("Download Resource packs (", "下载资源包（"),
+            ("Download Shader packs (", "下载光影包（"),
+            ("Enable Built-in (", "启用内置模组（"),
+        ] {
+            if n > label.len() && is_label(t.get_unchecked(..label.len()),label.as_bytes()) {
+                let version = t.get_unchecked(label.len()..n - 1);
+                let value = if is_label(version,b"Latest") { "最新版本".as_bytes() } else { version };
+                return join(out,zh.as_bytes(),value,"）".as_bytes(),t);
+            }
+        }
     }
     if n > 4 && t.ends_with(" ›".as_bytes()) {
         if let Some(z) = find(t.get_unchecked(..n - 4)) {

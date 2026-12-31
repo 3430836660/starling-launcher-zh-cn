@@ -1,0 +1,968 @@
+[
+  {
+    "id": "0NGqlII7",
+    "title": "村民百姓（Villagefolk）",
+    "summary": "给每位村民起一个让人记得住的名字。",
+    "mod": "villagefolk"
+  },
+  {
+    "id": "0NvLznct",
+    "title": "远景地形桥接（Chunksmith Bridge）",
+    "summary": "在渲染距离外显示探索过的区块和 Chunksmith 服务器提供的地形。",
+    "mod": "chunksmith_bridge"
+  },
+  {
+    "id": "0NwJHcGf",
+    "title": "旭日进化（Sunny Evolution）",
+    "summary": "早期测试版，加入储能库、恒星反应堆、聚合合成和模块化装备等。",
+    "mod": "sunnyevolution"
+  },
+  {
+    "id": "1JBnLBED",
+    "title": "护甲状态栏（Armor HUD）",
+    "summary": "快捷栏旁显示已穿戴的护甲及耐久度，耐久过低时提醒。",
+    "mod": "armorhud"
+  },
+  {
+    "id": "1JYI3457",
+    "title": "精妙背包与存储（Sophisticated Backpacks and Storage）",
+    "summary": "背包、箱子、木桶和潜影盒可带物品搬运，随身携带时升级仍生效。",
+    "mod": "sophisticatedcore"
+  },
+  {
+    "id": "1LFLrmyZ",
+    "title": "旅行者头衔（Traveler's Titles）",
+    "summary": "进入新生物群系或维度时，渐显角色扮演游戏风格的地名标题。",
+    "mod": "travelerstitles"
+  },
+  {
+    "id": "1QHmH7em",
+    "title": "万能骨粉（Universal Bone Meal）",
+    "summary": "骨粉也能催熟仙人掌、甘蔗、藤蔓、下界疣、紫颂植物、珊瑚和花卉等。",
+    "mod": "universalbonemeal"
+  },
+  {
+    "id": "1s3Kg5b7",
+    "title": "更多箱子（Iron Chests）",
+    "summary": "早期测试版，提供 11 级箱子、原地升级和能看见内容物的水晶箱。",
+    "mod": "ironchest"
+  },
+  {
+    "id": "2LN5ICPK",
+    "title": "同类连锁采集（ChopPop）",
+    "summary": "挖掉一个方块，连着的同类方块也会一起掉落。",
+    "mod": "lete114_chop_pop"
+  },
+  {
+    "id": "2R08j410",
+    "title": "标记轮盘（Ping Wheel）",
+    "summary": "标记地点和实体，支持屏外方向指示、分频道和方位音效。",
+    "mod": "pingwheel"
+  },
+  {
+    "id": "2cEDLef9",
+    "title": "旭日创造编辑器（Sunrise Creative Editor）",
+    "summary": "在创造模式用创世宝珠选区、编辑地形、复用蓝图和生成几何造型。",
+    "mod": "sunrise_creative_editor"
+  },
+  {
+    "id": "3R2LLeFJ",
+    "title": "奇异魔符（Strangely Charming）",
+    "summary": "研习 26 种符文，建造宏伟之门，探索外域的五种生物群系。",
+    "mod": "strangely_charming"
+  },
+  {
+    "id": "43egvDDZ",
+    "title": "更多熔炉（Iron Furnaces）",
+    "summary": "各种金属熔炉能更快烧炼，还能用升级组件改造成工厂或发电机。",
+    "mod": "ironfurnaces"
+  },
+  {
+    "id": "44DLaAj1",
+    "title": "积灰烟囱（Sooty Chimneys）",
+    "summary": "烟雾随风飘动，烟囱使用后会积灰，可用斧子刮净。",
+    "mod": "sootychimneys"
+  },
+  {
+    "id": "4OWCS1VZ",
+    "title": "简易附魔（Easy Magic）",
+    "summary": "附魔台保留物品，可刷新附魔、灵活摆书架，还能查看雕纹书架藏书。",
+    "mod": "easymagic"
+  },
+  {
+    "id": "4Vdx2NAo",
+    "title": "鹦鹉的栅栏与墙（Macaw's Fences and Walls）",
+    "summary": "新增 198 种木质、金属和石质栅栏、栅栏门、墙与树篱。",
+    "mod": "mcwfences"
+  },
+  {
+    "id": "518PGKVS",
+    "title": "通用内容预览（Universal Viewer）",
+    "summary": "直接预览地图、潜影盒、收纳袋和末影箱内的内容。",
+    "mod": "universal_viewer"
+  },
+  {
+    "id": "5M4ULtVH",
+    "title": "储物抽屉（Storage Drawers）",
+    "summary": "早期测试版，加入压缩抽屉、控制器、装饰框、镶框抽屉和升级组件。",
+    "mod": "storagedrawers"
+  },
+  {
+    "id": "5aDdjlZ2",
+    "title": "安全出生点（SafeSpawn）",
+    "summary": "将出生在水、熔岩、火焰或树叶上的新玩家移到最近的安全地面。",
+    "mod": "safespawn"
+  },
+  {
+    "id": "69N1Wg7O",
+    "title": "钓鱼助手（Hookline）",
+    "summary": "客户端挂机钓鱼助手，自动收竿、抛竿并整理渔获。",
+    "mod": "hookline"
+  },
+  {
+    "id": "6jyAPoex",
+    "title": "加速世界（Minecraft Accelerated）",
+    "summary": "用剪刀为雕刻南瓜、南瓜灯和灵魂南瓜灯刻出九种新表情。",
+    "mod": "mcaccel"
+  },
+  {
+    "id": "7X6lCufo",
+    "title": "背包整理增强（Better Inventory）",
+    "summary": "支持物品整理、自动补货、装备显示、滑翔快捷栏和拾取清单。",
+    "mod": "better_inventory"
+  },
+  {
+    "id": "7iLIx5Kt",
+    "title": "昼夜调节（Better Days）",
+    "summary": "自定义白天与夜晚的长度，睡觉时可加快时间流逝。",
+    "mod": "betterdays"
+  },
+  {
+    "id": "7ma3ixHt",
+    "title": "右键收获（Right Click Harvest）",
+    "summary": "右键点击成熟作物即可收获并重新播种。",
+    "mod": "rightclickharvest"
+  },
+  {
+    "id": "7sy0VYV0",
+    "title": "定位栏头像（Locator Heads）",
+    "summary": "在定位栏显示玩家头像、指南针和名称。",
+    "mod": "locator_heads"
+  },
+  {
+    "id": "9CO1cV51",
+    "title": "耕地保护（Secure Crops）",
+    "summary": "用三条游戏规则保护耕地和作物，防止被踩坏。",
+    "mod": "securecrops"
+  },
+  {
+    "id": "9SYOjvcc",
+    "title": "巨嘴鸟（Toucan）",
+    "summary": "彩喙巨嘴鸟在丛林树冠间跳跃飞翔，可用西瓜片驯服。",
+    "mod": "toucan"
+  },
+  {
+    "id": "9YRRgmaf",
+    "title": "破晓工具箱（Daybreak）",
+    "summary": "在同一个菜单里使用坐标、时钟、装备显示、路径点、缩放和全亮等工具。",
+    "mod": "daybreak"
+  },
+  {
+    "id": "ArbTe1hZ",
+    "title": "统计信息增强（Statistics+）",
+    "summary": "统计界面支持分页、搜索、排序和保存本地快照。",
+    "mod": "statsplus"
+  },
+  {
+    "id": "B1v3fO1m",
+    "title": "越肩视角重制版（Shoulder Surfing Reloaded）",
+    "summary": "提供可独立转动的第三人称越肩镜头，准星跟随实际交互目标。",
+    "mod": "shouldersurfing"
+  },
+  {
+    "id": "BPT9kjKd",
+    "title": "更多熔炉（Iron Furnaces）",
+    "summary": "各种金属熔炉能更快烧炼，还能用升级组件改造成工厂或发电机。",
+    "mod": "ironfurnaces"
+  },
+  {
+    "id": "BaJl4bPJ",
+    "title": "电梯（Elevator）",
+    "summary": "站在电梯方块上，跳跃上升，潜行下降。",
+    "mod": "elevatorid"
+  },
+  {
+    "id": "CU3l5fXH",
+    "title": "玉（Jade）",
+    "summary": "显示准星指向的方块、流体或生物，以及所属模组和适用工具。",
+    "mod": "jade"
+  },
+  {
+    "id": "CYalQiib",
+    "title": "YUNG 的矿井优化（YUNG's Better Mineshafts）",
+    "summary": "废弃矿井拥有宽阔走廊、楼梯和工作区，按当地群系选用木材和石料。",
+    "mod": "bettermineshafts"
+  },
+  {
+    "id": "CfFtKsmI",
+    "title": "洞穴探险（Spelunkery）",
+    "summary": "多种岩石中可生成矿石，新增宝石原石、岩盐、软玉、荧光棒和绳梯等。",
+    "mod": "spelunkery"
+  },
+  {
+    "id": "Cv28eL8s",
+    "title": "饰品栏接口（Curios API）",
+    "summary": "物品栏旁新增数据驱动的饰品槽，可装备戒指、项链、腰带和护符等。",
+    "mod": "curios"
+  },
+  {
+    "id": "EDGyj5Qi",
+    "title": "小精灵（Fairies）",
+    "summary": "用发光浆果结交小精灵，它们会绕着你飞，让脚步更轻并留下精灵粉。",
+    "mod": "fairies"
+  },
+  {
+    "id": "EEMBWoEh",
+    "title": "超级相机（SuperCam）",
+    "summary": "支持按住缩放、自由视角和镜头运动，可开启手部呼吸动画。",
+    "mod": "supercam"
+  },
+  {
+    "id": "EsUvaMlV",
+    "title": "现代标识（Modern Markings）",
+    "summary": "用线条、箭头、警戒条纹、警示牌、字母、数字和电压标识装饰地面与墙。",
+    "mod": "modernmarkings"
+  },
+  {
+    "id": "FJPJlrtN",
+    "title": "搬运（Carry On）",
+    "summary": "双手空空时按住搬运键并右击，即可抱起箱子、其他方块实体和小型生物。",
+    "mod": "carryon"
+  },
+  {
+    "id": "FKbOzXgP",
+    "title": "神秘农业（Mystical Agriculture）",
+    "summary": "早期测试版，提供下级精华作物及其种子、精华和锭。",
+    "mod": "mysticalagriculture"
+  },
+  {
+    "id": "FW86ELMG",
+    "title": "自动钓鱼（LetMeFish）",
+    "summary": "鱼儿咬钩时自动收竿，再次抛竿。",
+    "mod": "auto_fishing"
+  },
+  {
+    "id": "FoptjgkI",
+    "title": "噪音消除重制版（Bad Wither No Cookie - Reloaded）",
+    "summary": "按需静音全局音效和生物声音，提供头戴装备静音书与管理员命令。",
+    "mod": "badwithernocookie"
+  },
+  {
+    "id": "FpnTqSPx",
+    "title": "时见工具间（Tokimi's Toolshed）",
+    "summary": "加入锤、挖掘铲、镰刀、修枝剪、伐木斧、铜桶、泥铲、凿子和算盘。",
+    "mod": "tokimistoolshed"
+  },
+  {
+    "id": "G64MZKJH",
+    "title": "多彩背包（Backpack）",
+    "summary": "背包有三种容量和十六种颜色，另有工作台、末影和自动拾取背包。",
+    "mod": "backpack"
+  },
+  {
+    "id": "GRPsn6VD",
+    "title": "附魔描述（Enchantment Descriptions）",
+    "summary": "在物品提示中为每条附魔添加效果说明。",
+    "mod": "enchantmentdescriptions"
+  },
+  {
+    "id": "Hj69RRll",
+    "title": "独眼巨人（Cyclops）",
+    "summary": "洞口的独眼巨人放牧羊群，会用木棒砸地并投掷巨石。",
+    "mod": "cyclops"
+  },
+  {
+    "id": "HqCzCSkE",
+    "title": "海鸥（Seagulls）",
+    "summary": "海鸥会随船飞行、抢食和随波漂浮，喂鱼结交后还能帮你捕鱼。",
+    "mod": "seagulls"
+  },
+  {
+    "id": "IMZpWkAP",
+    "title": "舒适用品（Comforts）",
+    "summary": "用睡袋在野外过夜，或在吊床上小憩，保留原来的重生点。",
+    "mod": "comforts"
+  },
+  {
+    "id": "JvpG1NjQ",
+    "title": "神话升级（Mythic Upgrades）",
+    "summary": "新增八种宝石、尼可矿、矿石与晶洞，以及各具特殊效果的工具和护甲。",
+    "mod": "mythicupgrades"
+  },
+  {
+    "id": "KP1Fa50Q",
+    "title": "简易照明（Simply Light）",
+    "summary": "160 种彩色照明方块，包括灯板、灯泡、灯条、灯柱和边缘灯。",
+    "mod": "simplylight"
+  },
+  {
+    "id": "KqN0gfy9",
+    "title": "萤火虫（Fireflies）",
+    "summary": "温暖的夜晚会出现萤火虫，装进玻璃罐就成了一盏柔光灯。",
+    "mod": "fireflies"
+  },
+  {
+    "id": "L0tMXPaW",
+    "title": "更多箱子（ironchest）",
+    "summary": "提供八级储物箱和九种原地升级方案，支持数据驱动配置。",
+    "mod": "ironchest"
+  },
+  {
+    "id": "M8bq6zGg",
+    "title": "旭日生物前置库（Sunrise Creatures）",
+    "summary": "旭日生物系列必备，提供生物图鉴、玻璃罐和创造模式标签页。",
+    "mod": "creature"
+  },
+  {
+    "id": "MB4FPruT",
+    "title": "动态帧率（Dynamic FPS）",
+    "summary": "游戏失焦、最小化、闲置或使用电池时降低帧率和音量。",
+    "mod": "dynamicfps"
+  },
+  {
+    "id": "NMyKZ93F",
+    "title": "潜影盒预览（Shulker Tooltip）",
+    "summary": "悬停在潜影盒上并按住 Ctrl，以同色的 9×3 网格预览物品。",
+    "mod": "shulker_tooltip"
+  },
+  {
+    "id": "NQsQbQtl",
+    "title": "工厂方块（Factory Blocks）",
+    "summary": "新增 49 种工业装饰方块，含格栅、风扇、管道、通风口和警戒条纹等。",
+    "mod": "factory_blocks"
+  },
+  {
+    "id": "NhSgeyn6",
+    "title": "缤纷石材（Ztones）",
+    "summary": "36 种石材各有 16 种花纹，另有平板灯、加速板、园土和随身工作台。",
+    "mod": "ztones"
+  },
+  {
+    "id": "OKEQx7ZP",
+    "title": "神秘农业扩展（Mystical Agradditions）",
+    "summary": "神秘农业的早期扩展，加入六级作物、终极精华材料、精华煤和精华苹果。",
+    "mod": "mysticalagradditions"
+  },
+  {
+    "id": "OoBpN9y7",
+    "title": "祛魔台（Dis-Enchanting Table）",
+    "summary": "把物品上的附魔转移到书上，或将一本附魔书拆成两本。",
+    "mod": "disenchanting_table"
+  },
+  {
+    "id": "OzOGlZTW",
+    "title": "秃鹫（Vulture）",
+    "summary": "用生鸡肉驯服沙漠秃鹫，装鞍飞行，挂上两个箱子，还能用爪子携带生物。",
+    "mod": "vulture"
+  },
+  {
+    "id": "P36RM5qB",
+    "title": "落叶（Falling Leaves）",
+    "summary": "树叶方块飘落随风移动的叶片与雪花。",
+    "mod": "fallingleaves"
+  },
+  {
+    "id": "P740JSG3",
+    "title": "同步歌词（Sunny Lyrics）",
+    "summary": "在游戏界面和世界中同步显示正在播放的歌曲歌词。",
+    "mod": "sunnylyrics"
+  },
+  {
+    "id": "PvhQXGNH",
+    "title": "大海雀（Auk）",
+    "summary": "寒冷海岸上不会飞的海鸟，能浮水潜泳捕鱼，可用鱼结交。",
+    "mod": "auk"
+  },
+  {
+    "id": "Q4PbUt15",
+    "title": "蘑菇精灵（Sporelins）",
+    "summary": "会伪装成蘑菇的小精灵，结交后会照料菇田、煮汤并在夜间发光。",
+    "mod": "sporelins"
+  },
+  {
+    "id": "Qb4TZdgL",
+    "title": "盔甲架雕像（Armor Statues）",
+    "summary": "调整盔甲架的姿势、位置和装备，兼容原版命令及 Vanilla Tweaks。",
+    "mod": "armorstatues"
+  },
+  {
+    "id": "R34s5xaF",
+    "title": "机械动力（Create）",
+    "summary": "机械动力 6.0.11 原生移植，含传动轴、齿轮、传送带、辊压机和列车。",
+    "mod": "create"
+  },
+  {
+    "id": "R9B9e1sb",
+    "title": "亮度调节（Gamma Utils）",
+    "summary": "突破原版亮度上限，使用快捷键调整伽马值。",
+    "mod": "gamma_utils_sunrise"
+  },
+  {
+    "id": "Rpuu0og0",
+    "title": "敌对生物神经网络（Hostile Neural Networks）",
+    "summary": "通过战斗训练生物数据模型，再模拟生物来生产掉落物。",
+    "mod": "hostilenetworks"
+  },
+  {
+    "id": "RwN3a95s",
+    "title": "风暴之灵（Storm Spirits）",
+    "summary": "雷暴中诞生的闪电精灵会电击攻击者，火花可在瞄准位置召唤闪电。",
+    "mod": "storm_spirits"
+  },
+  {
+    "id": "TOacTW0r",
+    "title": "无尽贪婪（Avaritia）",
+    "summary": "加入 9×9 终极合成台、中子素、奇点和无尽装备。",
+    "mod": "avaritia"
+  },
+  {
+    "id": "TY80zbQ6",
+    "title": "误操作防护（Preventer）",
+    "summary": "防止误挖方块、误用工具和误伤生物。",
+    "mod": "sunrise_preventer"
+  },
+  {
+    "id": "TwUh0Uz5",
+    "title": "旭日模组管理器（SunnyMods）",
+    "summary": "带图标的模组列表，支持搜索、筛选并进入各模组设置。",
+    "mod": "sunnymods"
+  },
+  {
+    "id": "UFcB1ezX",
+    "title": "便捷搭桥（Bridging Mod）",
+    "summary": "像基岩版一样向方块外搭桥，带方向提示、方块轮廓和台阶对齐。",
+    "mod": "bridgingmod"
+  },
+  {
+    "id": "UV3iYnaN",
+    "title": "雨润作物（Crops Love Rain）",
+    "summary": "下雨时作物生长得更快。",
+    "mod": "cropsloverain"
+  },
+  {
+    "id": "UpatDB0g",
+    "title": "指南书前置库（GuideME）",
+    "summary": "为多个模组提供共用指南书，按 W 查看各模组的说明页面。",
+    "mod": "guideme"
+  },
+  {
+    "id": "WFZs73aL",
+    "title": "原版生物图鉴（Vanilla Bestiary）",
+    "summary": "记录原版生物的相遇地点、食物、产物和掉落物。",
+    "mod": "vanilla_bestiary"
+  },
+  {
+    "id": "XvVRpVxm",
+    "title": "玉（Jade）",
+    "summary": "显示准星指向的方块、流体或生物，以及所属模组和适用工具。",
+    "mod": "jade"
+  },
+  {
+    "id": "YKejpBG6",
+    "title": "延迟显示增强（Better Ping Display）",
+    "summary": "在 Tab 玩家列表显示实际延迟毫秒数，并按延迟高低着色。",
+    "mod": "betterpingdisplay"
+  },
+  {
+    "id": "YSxjWaGS",
+    "title": "旭日连锁采集（Sunny Ultimine）",
+    "summary": "一次挖掘整条矿脉、隧道或指定形状，也支持批量使用工具和收获作物。",
+    "mod": "sunny_ultimine"
+  },
+  {
+    "id": "YuEIt58F",
+    "title": "经验修补增强（Better Than Mending）",
+    "summary": "潜行时使用带经验修补的受损物品，消耗自身经验修复它。",
+    "mod": "betterthanmending"
+  },
+  {
+    "id": "Z7SFz2ox",
+    "title": "JEI 物品管理器（JEI）",
+    "summary": "从物品栏旁的列表查询物品的合成配方和用途。",
+    "mod": "jei"
+  },
+  {
+    "id": "ZBqSXRTz",
+    "title": "耐久预警（Durability Ping）",
+    "summary": "装备即将损坏时，在快捷栏上方显示红色警告并响两声。",
+    "mod": "durability_ping"
+  },
+  {
+    "id": "Zk3hIjUh",
+    "title": "整树倒下（Falling Trees）",
+    "summary": "用斧子砍掉树干底部的原木，整棵树会连同树叶一起倒下。",
+    "mod": "fallingtrees"
+  },
+  {
+    "id": "ZnPqHvTo",
+    "title": "大象（Elephant）",
+    "summary": "用甘蔗驯服草原象，双人骑乘、繁育幼象，还能在两侧各挂两个箱子。",
+    "mod": "elephant"
+  },
+  {
+    "id": "ZwykgDgN",
+    "title": "搬运（Carry On）",
+    "summary": "双手空空时按住搬运键并右击，即可抱起箱子、其他方块实体和小型生物。",
+    "mod": "carryon"
+  },
+  {
+    "id": "aAKT2W7M",
+    "title": "YUNG 的桥梁（YUNG's Bridges）",
+    "summary": "在河岸合适的地方生成石桥和木桥，其中一些已经残破。",
+    "mod": "yungsbridges"
+  },
+  {
+    "id": "aHkkYRPa",
+    "title": "苹果皮（AppleSkin）",
+    "summary": "显示食物能恢复的饥饿值、饱和度和生命值，并在界面显示消耗度。",
+    "mod": "appleskin"
+  },
+  {
+    "id": "aeE6lG5F",
+    "title": "匠魂（抢先体验）（Tinkers' Construct (Early Access)）",
+    "summary": "在冶炼炉中熔炼金属，浇铸工具部件，组装并强化工具。",
+    "mod": "tconstruct"
+  },
+  {
+    "id": "b2WUqSVf",
+    "title": "界面开发库（owo）",
+    "summary": "为模组提供界面布局、组件、XML 模型、菜单和屏幕显示功能。",
+    "mod": "owo"
+  },
+  {
+    "id": "bC7SbHr2",
+    "title": "饰品（Trinkets）",
+    "summary": "新增帽子、项链、披风等 15 个装备槽，按 G 或右击物品即可佩戴。",
+    "mod": "trinkets"
+  },
+  {
+    "id": "bNyc6WCj",
+    "title": "植物魔法（Botania）",
+    "summary": "第十阶段移植，含两阶盖亚守护者、六件遗物、命运骰子和泰拉装备等。",
+    "mod": "botania"
+  },
+  {
+    "id": "bPRO6MYa",
+    "title": "道路疾跑（Block Runner）",
+    "summary": "在土径和石砖上跑得更快，可用数据包设置各方块的移动速度。",
+    "mod": "blockrunner"
+  },
+  {
+    "id": "bSETUGA3",
+    "title": "鹦鹉的小径与铺装（Macaw's Paths and Pavings）",
+    "summary": "加入 316 种石材、砖、木材和泥土风格的小径、铺装、台阶与楼梯。",
+    "mod": "mcwpaths"
+  },
+  {
+    "id": "baVjLc65",
+    "title": "动态披风（SuperCapes）",
+    "summary": "披风会随动作飘动，支持公开披风图案和专属设置面板。",
+    "mod": "supercapes"
+  },
+  {
+    "id": "bknUAPjb",
+    "title": "隐形展示框（Invisible Frames）",
+    "summary": "潜行时对物品展示框使用交互键，使框体隐形，只显示物品。",
+    "mod": "invisibleframes"
+  },
+  {
+    "id": "brgDt5sT",
+    "title": "YUNG 的女巫小屋优化（YUNG's Better Witch Huts）",
+    "summary": "重新设计沼泽与红树林沼泽中的女巫小屋，加入女巫法阵。",
+    "mod": "betterwitchhuts"
+  },
+  {
+    "id": "brrQGyw5",
+    "title": "近距离语音（Earshot）",
+    "summary": "在简易语音聊天服务器上使用立体声定位、按键说话、耳语和群聊。",
+    "mod": "earshot"
+  },
+  {
+    "id": "c0wPLpcU",
+    "title": "水母（Jellyfish）",
+    "summary": "成群游动的水母会蜇人，部分在深海发光，可用桶捕捉后放进水族箱。",
+    "mod": "jellyfish"
+  },
+  {
+    "id": "cIixJqOX",
+    "title": "树叶快速腐烂（Accelerated Decay）",
+    "summary": "砍树后，失去支撑的树叶以每刻五块的速度消失。",
+    "mod": "accelerateddecay"
+  },
+  {
+    "id": "chPsUoMj",
+    "title": "鼠标滚轮整理（Mouse Wheelie）",
+    "summary": "滚动转移物品，配合组合键移动或丢弃物品，按中键整理。",
+    "mod": "mousewheelie"
+  },
+  {
+    "id": "cqXLbgxI",
+    "title": "鹦鹉的活板门（Macaw's Trapdoors）",
+    "summary": "加入 224 种木制、玻璃和金属活板门，附带活板门图样。",
+    "mod": "mcwtrpdoors"
+  },
+  {
+    "id": "eBmsOKMa",
+    "title": "旅行者头衔（Traveler's Titles）",
+    "summary": "进入新生物群系或维度时，渐显角色扮演游戏风格的地名标题。",
+    "mod": "travelerstitles"
+  },
+  {
+    "id": "eptmoJUj",
+    "title": "关闭路径点与定位栏（No Waypoints/Locator Bar）",
+    "summary": "停止服务器的路径点追踪，客户端也可随时隐藏定位栏。",
+    "mod": "no_way"
+  },
+  {
+    "id": "f0PF6EzQ",
+    "title": "旅途传送石（Wayfarer Stones）",
+    "summary": "在各地放置并激活传送石，即可在已发现的传送石之间旅行。",
+    "mod": "wayfarer_stones"
+  },
+  {
+    "id": "gDy2PUOL",
+    "title": "枪械工坊（Gunworks）",
+    "summary": "开发中，加入立体枪械、配件、军用装备、独立弹匣和弹道模拟。",
+    "mod": "gunworks"
+  },
+  {
+    "id": "gUGxsOnu",
+    "title": "通用墓碑（Universal Graves）",
+    "summary": "死亡后，物品会保存在死亡地点的墓碑中。",
+    "mod": "universalgraves"
+  },
+  {
+    "id": "gVfFLg2J",
+    "title": "应用能源 2（抢先体验）（Applied Energistics 2 (Early Access)）",
+    "summary": "通过 ME 网络以能量形式存储物品和流体，并实现自动合成。",
+    "mod": "ae2"
+  },
+  {
+    "id": "glxJI3vO",
+    "title": "旭日辅助工具（Sunrise Tweaks）",
+    "summary": "可开启全亮、缩放、自由视角、背包整理、宏、自动伐木和村民交易等。",
+    "mod": "sunrise_tweaks"
+  },
+  {
+    "id": "hpCoCCIB",
+    "title": "更多光源（Additional Lights）",
+    "summary": "用原版材料制作灯具、火把、立式火把和火坑，另有灵魂与光明魔杖。",
+    "mod": "additional_lights"
+  },
+  {
+    "id": "iGgilH9m",
+    "title": "物品展示（Show Me What You Got）",
+    "summary": "在聊天中展示鼠标指向的物品，其他玩家悬停即可查看提示。",
+    "mod": "smwyg"
+  },
+  {
+    "id": "iduZWDER",
+    "title": "金饰护甲（Respect My Trims）",
+    "summary": "穿戴带金质纹饰或猪鼻纹样的护甲，也能像穿金甲一样安抚猪灵。",
+    "mod": "respectmytrims"
+  },
+  {
+    "id": "ihzPxcaa",
+    "title": "深钻采石场（Deepbore Quarry）",
+    "summary": "消耗熔炉燃料向下开挖方形矿坑直至基岩，将产物存入旁边的箱子。",
+    "mod": "deepbore_quarry"
+  },
+  {
+    "id": "ikJ1tzNj",
+    "title": "便捷命名牌（Convenient Name Tags）",
+    "summary": "可剪下或在生物死亡时回收命名牌，重复同名命名也不会浪费。",
+    "mod": "convenientnametags"
+  },
+  {
+    "id": "j32vhiOj",
+    "title": "经验球聚合（Clumps）",
+    "summary": "合并附近的经验球，保留经验总量并取消拾取延迟。",
+    "mod": "clumps"
+  },
+  {
+    "id": "jxONSHgN",
+    "title": "预设游戏规则（Preferred Gamerules）",
+    "summary": "在配置文件中设置偏好，新世界会自动采用这些游戏规则。",
+    "mod": "preferredgamerules"
+  },
+  {
+    "id": "k9xzyazh",
+    "title": "全息伤害显示（Holo Damage Indicator）",
+    "summary": "在实体上方动态显示伤害和治疗数值，支持自定义样式。",
+    "mod": "holo_damage_indicator_sunrise"
+  },
+  {
+    "id": "kNwfe8pN",
+    "title": "拾取提示（Pick Up Notifier）",
+    "summary": "在屏幕上列出刚捡到的物品、经验球和箭，支持自定义显示。",
+    "mod": "pickupnotifier"
+  },
+  {
+    "id": "kVa46eKf",
+    "title": "快速装备图腾（fast totem）",
+    "summary": "按住 Shift 点击不死图腾即可直接移到副手。",
+    "mod": "fast_totem"
+  },
+  {
+    "id": "khjxKDfD",
+    "title": "自动登录（LetMeIn）",
+    "summary": "支持按服务器单独授权自动登录和注册。",
+    "mod": "autologin"
+  },
+  {
+    "id": "kk3cRAmj",
+    "title": "直升机（Helicopters）",
+    "summary": "开发中的 UH-1H 直升机，配备驾驶舱、八个座位、舱门机枪和降落伞。",
+    "mod": "helicopters"
+  },
+  {
+    "id": "lg0nzXEj",
+    "title": "瓢虫（Ladybugs）",
+    "summary": "五种瓢虫栖息在花上，落到身上时会按斑点数赋予相应分钟的幸运。",
+    "mod": "ladybugs"
+  },
+  {
+    "id": "lqnaxXEW",
+    "title": "更多聊天记录（More Chat History）",
+    "summary": "聊天记录上限从 100 条增加至 16384 条。",
+    "mod": "morechathistory"
+  },
+  {
+    "id": "lw4j9EQ2",
+    "title": "云雾玻璃（Cloud Glass）",
+    "summary": "加入十六种染料颜色的云雾玻璃，可以透视也可以穿行。",
+    "mod": "cloudglass"
+  },
+  {
+    "id": "mCECMd6Q",
+    "title": "旭日缩放（Sunrise Zoom）",
+    "summary": "可替换望远镜的缩放方式，也可设置独立的平滑缩放按键。",
+    "mod": "sunrise_zoom"
+  },
+  {
+    "id": "msr6PPdN",
+    "title": "树叶速落（LeafPop）",
+    "summary": "树木倒下后，失去原木支撑的叶片会分批快速掉落。",
+    "mod": "lete114_leaf_pop"
+  },
+  {
+    "id": "mw5hjjtP",
+    "title": "边境地图（Frontier）",
+    "summary": "提供小地图和世界地图，可显示路径点、生物和不同高度的洞穴。",
+    "mod": "frontier"
+  },
+  {
+    "id": "nBvI0YE8",
+    "title": "血魔法（Blood Magic）",
+    "summary": "首次公测，含献祭、鲜血祭坛、印记、仪式、恶魔意志、炼金与生命护甲。",
+    "mod": "bloodmagic"
+  },
+  {
+    "id": "nW3paD5s",
+    "title": "汤姆的简易存储（Tom's Simple Storage）",
+    "summary": "用存储连接器将箱子组成网络，通过存储终端或合成终端访问全部物品。",
+    "mod": "toms_storage"
+  },
+  {
+    "id": "o75iojzG",
+    "title": "物品栏移动（InvMove）",
+    "summary": "打开背包、箱子等界面时仍可行走、跳跃、潜行和疾跑。",
+    "mod": "invmove"
+  },
+  {
+    "id": "o7DGgKeA",
+    "title": "岩浆傀儡（Magma Golem）",
+    "summary": "下界沉睡着六格高的岩浆巨人，唤醒它、用雪冷却它并夺取其核心。",
+    "mod": "magma_golem"
+  },
+  {
+    "id": "oPJBWpql",
+    "title": "蝎子（Scorpions）",
+    "summary": "沙漠、恶地与洞穴中的蝎子会蜇人，尾刺可以制成投掷匕首。",
+    "mod": "scorpions"
+  },
+  {
+    "id": "oR9a6L0Y",
+    "title": "刷怪笼强化（Apothic Spawners）",
+    "summary": "用精准采集回收刷怪笼，用物品调整延迟、数量、范围、智能和光照限制。",
+    "mod": "apothic_spawners"
+  },
+  {
+    "id": "oS1nuqtY",
+    "title": "穿透点击（ClickThrough）",
+    "summary": "隔着容器上的告示牌和旗帜也能直接打开容器。",
+    "mod": "clickthrough"
+  },
+  {
+    "id": "oerZgNSu",
+    "title": "动态鞘翅（Dynamic Elytra）",
+    "summary": "鼠标控制俯仰与倾斜，A/D 转向，镜头随飞行翻滚。仍在开发中。",
+    "mod": "dynamic_elytra"
+  },
+  {
+    "id": "pLyRmLR3",
+    "title": "寂静宝石（Silent's Gems）",
+    "summary": "新增 21 种宝石及矿石、建筑方块、灯具、发光玫瑰、传送器和咖啡等。",
+    "mod": "silentgems"
+  },
+  {
+    "id": "plutolib",
+    "title": "冥王星前置库（PlutoLib）",
+    "summary": "为原生模组提供类似 Fabric API 的通用开发接口。",
+    "mod": "pluto_lib"
+  },
+  {
+    "id": "q1U0c1Ao",
+    "title": "玩家动画库（Player Animator）",
+    "summary": "为玩家模型提供分层关键帧动画，支持 Emotecraft 的 JSON 格式。",
+    "mod": "playeranimator"
+  },
+  {
+    "id": "q4tpfIcX",
+    "title": "飞鱼（Flying Fish）",
+    "summary": "温暖海域中的飞鱼会跃出水面滑翔，可用桶捕捉、垂钓或烹饪。",
+    "mod": "flying_fish"
+  },
+  {
+    "id": "qTkxrWpZ",
+    "title": "奇趣饰品（Things）",
+    "summary": "加入单片眼镜、苔藓项链、采矿手套、袜子、磁铁、炼狱权杖和容器钥匙等。",
+    "mod": "things"
+  },
+  {
+    "id": "qadCZKG7",
+    "title": "经典管道（Classic Pipes）",
+    "summary": "需冥王星前置库，可在箱子、储罐、熔炉和匠魂工作站间输送物品与流体。",
+    "mod": "pipes"
+  },
+  {
+    "id": "qdEdTkKt",
+    "title": "多层状态条（Overflowing Bars）",
+    "summary": "用彩色分层和层数显示生命值、护甲值与盔甲韧性，节省屏幕空间。",
+    "mod": "overflowingbars"
+  },
+  {
+    "id": "qe9B3Uf7",
+    "title": "蝴蝶与飞蛾（Butterflies）",
+    "summary": "白天有蝴蝶，夜里有飞蛾，多种色彩与花纹，可用玻璃罐捕捉。",
+    "mod": "butterflies"
+  },
+  {
+    "id": "qpVTLyzT",
+    "title": "杂物与家具（Clutter）",
+    "summary": "加入可坐的家具、可开关的灯具、窗帘和橱柜，以及铜、银与缟玛瑙装饰。",
+    "mod": "clutter"
+  },
+  {
+    "id": "qzQlsFWp",
+    "title": "YUNG 的额外建筑（YUNG's Extras）",
+    "summary": "新增沼泽遗迹和沙漠装饰，含拱门、教堂遗址、带可疑沙子的水井等。",
+    "mod": "yungsextras"
+  },
+  {
+    "id": "sNRF7FpJ",
+    "title": "动态模糊（Motion Blur）",
+    "summary": "转动视角、奔跑和飞行时增加平滑的动态模糊效果。",
+    "mod": "motion_blur"
+  },
+  {
+    "id": "tPCCXDEW",
+    "title": "附魔书架摆放优化（Better Enchantment Bookshelf Placement）",
+    "summary": "附魔台可识别最远 16 格外的书架，可选择是否要求视线畅通。",
+    "mod": "bebpm"
+  },
+  {
+    "id": "u5S86SBI",
+    "title": "简易铁砧（Easy Anvils）",
+    "summary": "铁砧保留物品，支持铁块维修、彩色命名，可调整修复成本和累积惩罚。",
+    "mod": "easyanvils"
+  },
+  {
+    "id": "uUmvRRF3",
+    "title": "聊天增强（Chatty）",
+    "summary": "聊天栏加入玩家头像、时间戳、重复消息折叠、历史记录和符号选择器。",
+    "mod": "chatty"
+  },
+  {
+    "id": "utIDSCOG",
+    "title": "竹节虫与叶虫（Phasmids）",
+    "summary": "伪装成树枝和叶片的昆虫，可用玻璃罐捕捉后放到自己的树上。",
+    "mod": "phasmids"
+  },
+  {
+    "id": "vHgZMV1h",
+    "title": "挂机助手（LetMeAFK）",
+    "summary": "可设置定时动作防止被判定为挂机，并支持自动退出。",
+    "mod": "letmeafk"
+  },
+  {
+    "id": "wYVYophG",
+    "title": "腐肉烧皮革（Just Another Rotten Flesh to Leather）",
+    "summary": "用熔炉或烟熏炉把腐肉烧成皮革。",
+    "mod": "jrftl"
+  },
+  {
+    "id": "woOSyWLz",
+    "title": "鹦鹉的门（Macaw's Doors）",
+    "summary": "加入 294 种木制、玻璃、金属及主题门，附带门的图样。",
+    "mod": "mcwdoors"
+  },
+  {
+    "id": "wtDTlfG3",
+    "title": "乌鸫（Blackbirds）",
+    "summary": "林地和草甸间的鸣禽，在晨昏歌唱，可用甜浆果结交。",
+    "mod": "blackbirds"
+  },
+  {
+    "id": "x0EwCB1L",
+    "title": "蜣螂（Dung Beetles）",
+    "summary": "跟随兽群、在星空下滚动并掩埋粪球，让退化的牧场恢复生机。",
+    "mod": "dung_beetles"
+  },
+  {
+    "id": "xiujjEeD",
+    "title": "蚯蚓（Worms）",
+    "summary": "雨天会钻出地面的蚯蚓，安置在田园中可帮助作物生长。",
+    "mod": "worms"
+  },
+  {
+    "id": "xssxn0N6",
+    "title": "穿草攻击（Cut Through）",
+    "summary": "隔着高草等无碰撞体积的方块直接攻击生物，并保留植物。",
+    "mod": "cutthrough"
+  },
+  {
+    "id": "z5G1nJhx",
+    "title": "自动鞘翅（Auto Elytra）",
+    "summary": "空中二次跳跃自动装备鞘翅并滑翔，落地后换回最佳胸甲。",
+    "mod": "auto_elytra"
+  },
+  {
+    "id": "zgYde1hp",
+    "title": "进度增强（Advancements+）",
+    "summary": "全窗口进度树，支持搜索、筛选和屏幕进度提示。",
+    "mod": "advplus"
+  },
+  {
+    "id": "zuexvwjV",
+    "title": "旭日调试面板（SunnyF3）",
+    "summary": "重新整理 F3 信息，可调整各分区的位置、可见性和样式。",
+    "mod": "sunnyf3"
+  },
+  {
+    "id": "zvj3P0dH",
+    "title": "真实星空（Stellarsky）",
+    "summary": "还原工业化前的夜空，523 颗亮星在真实位置闪烁，还加入了黑洞等。",
+    "mod": "stellarsky"
+  }
+]

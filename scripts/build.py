@@ -8,7 +8,8 @@ import tempfile
 import zipfile
 from pathlib import Path
 
-from resources import ROOT, android_strings, libraries, lowbudget
+import controls
+from resources import HOST, ROOT, android_strings, libraries, lowbudget
 from runtime import build_zip
 
 INPUTS = ROOT / "inputs"
@@ -89,11 +90,34 @@ def assemble(apk, tmp):
     calls = [
         "LangFixer;->check(Landroid/content/Context;)V",
         "LocalJava;->prepare(Landroid/content/Context;)V",
+        "ControlTextures;->restore(Landroid/content/Context;)V",
         "UpdateChecker;->check(Landroid/app/Activity;)V",
+        "ModCompat;->bind(Landroid/app/Activity;)V",
     ]
     startup = "".join(
         f"\n    invoke-static {{p0}}, L{PACKAGE}/{method}\n" for method in calls
     )
+    hold = (
+        f"    invoke-static {{p0, p1, p2, p3}}, L{PACKAGE}/WorkService;"
+        "->hold(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Z)V"
+    )
+    observe = (
+        f"    invoke-static {{p0, p1, p3}}, L{PACKAGE}/ControlPreparation;"
+        "->observe(Landroid/content/Context;Ljava/lang/String;Z)V"
+    )
+    if code.count(hold) != 1:
+        raise ValueError("Unexpected preparation lifecycle")
+    code = code.replace(hold, hold + "\n\n" + observe)
+    callback = "    invoke-super {p0, p1, p2, p3}, Landroid/app/NativeActivity;->onActivityResult(IILandroid/content/Intent;)V"
+    if code.count(callback) != 1:
+        raise ValueError("Expected Starling document result handler")
+    code = code.replace(callback, callback + f"""
+    invoke-static {{p0, p1, p2, p3}}, L{PACKAGE}/CatalogPack;->result(Landroid/app/Activity;IILandroid/content/Intent;)Z
+    move-result v0
+    if-eqz v0, :starling_original_result
+    return-void
+    :starling_original_result
+""")
     activity.write_text(code.replace(marker, marker + startup), encoding="utf8")
     run(
         "java",
@@ -111,6 +135,9 @@ def assemble(apk, tmp):
 def package(tmp):
     with zipfile.ZipFile(OFFICIAL) as src:
         replacements = libraries(src, INPUTS / "NotoSansSC-source.ttf")
+        replacements[controls.KIT] = controls.prepare_kit(
+            src.read(controls.KIT), src.read(HOST), INPUTS / "controls"
+        )
         replacements["classes.dex"] = assemble(src, tmp)
         replacements["resources.arsc"] = android_strings(src.read("resources.arsc"))
         replacements["assets/lowbudget.zip"] = lowbudget(
@@ -130,9 +157,11 @@ def package(tmp):
             out.write(
                 build_zip(), "assets/jre25-arm64.zip", compress_type=zipfile.ZIP_STORED
             )
+            out.write(ROOT / "android/store-093.txt", "assets/mod-builds.txt",
+                      compress_type=zipfile.ZIP_DEFLATED)
             for path in sorted((ROOT / "licenses").rglob("*")):
                 if path.is_file():
-                    group = "jre25" if path.parent.name == "jre25" else "zh"
+                    group = path.parent.name if path.parent.name in ("jre25", "mods") else "zh"
                     out.write(path, f"assets/licenses/{group}/{path.name}")
 
 
@@ -145,7 +174,7 @@ def build():
         raise ValueError("Expected the official Starling v0.9.3 ARM64 APK")
     source = (ROOT / "android/UpdateChecker.java").read_text(encoding="utf8")
     version = re.search(r"LOCAL_VERSION\s*=\s*(\d+);", source).group(1)
-    dest = ROOT / "dist"
+    dest = Path(os.environ.get("STARLING_OUTPUT", ROOT / "dist"))
     dest.mkdir(exist_ok=True)
     key = os.getenv("STARLING_KEYSTORE")
     name = f"Starling-0.9.3-zh-v{version}" + ("" if key else "-unsigned") + ".apk"

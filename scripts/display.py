@@ -9,6 +9,8 @@ from pathlib import Path
 
 from elftools.elf.elffile import ELFFile
 from fonts import align
+import mod_compat
+import mirror
 
 BASE = Path(__file__).resolve().parents[1]
 # Entry arguments for the two 0.9.3 Ui implementations. The argument after
@@ -21,6 +23,9 @@ UI = [
     (0x5FA2E08, 2, 0xD10143FF),
     (0x62B76B8, 3, 0x6DB63BEF),
     (0x62B6BF4, 2, 0x6DB733ED),
+    # native_builds::wrapped(ui, face, size, width, text). Translate the
+    # complete result before the upstream word wrap splits compiler messages.
+    (0x5149814, 2, 0xD10503FF),
 ]
 
 
@@ -42,7 +47,7 @@ def compile_ui(pairs):
     tc = Path(os.environ["STARLING_RUST"])
     rust = tc / "bin/rustc.exe"
     lld = tc / "lib/rustlib/x86_64-pc-windows-msvc/bin/rust-lld.exe"
-    asm = ".text\n"
+    asm = mod_compat.ASM + mirror.ASM
     for i, (_, r, original) in enumerate(UI):
         asm += f"""
         .balign 16
@@ -61,7 +66,7 @@ def compile_ui(pairs):
         mov x0,x{r}
         mov x1,x{r + 1}
         add x2,sp,#160
-        bl translate
+        bl {"translate_build" if UI[i][0] == 0x5149814 else "translate"}
         stp x0,x1,[sp,#{8 * r}]
         ldp x0,x1,[sp]
         ldp x2,x3,[sp,#16]
@@ -151,6 +156,8 @@ def apply(data, pairs):
     assert h[:2] == [1, 4] and h[2] + h[5] == len(data)
     start = align(len(data))
     va = start - h[2] + h[3]
+    mod_compat.apply(data, obj, sym, va, branch)
+    mirror.apply(data, obj, sym, va, branch)
     for i, (pc, reg, prologue) in enumerate(UI):
         pos = pc - 0x4000
         old = struct.unpack_from("<I", data, pos)[0]

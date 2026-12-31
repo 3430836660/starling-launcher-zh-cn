@@ -26,3 +26,12 @@ __pycache__/
 .ruff_cache/
 .idea/
 .vscode/
+
+# Private deployment configs, machine-specific handoff notes and output
+/server/
+/docs/*-handoff.md
+*.smod
+*.hmod
+*.pfx
+*.jks.bak
+*.der

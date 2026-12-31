@@ -39,6 +39,8 @@ def update_locale(data, bounds, name, padding=b" "):
     original = json.loads(data[start:end])
     translations = dictionary(name)
     unknown = translations.keys() - original.keys()
+    if name == "platform":
+        unknown -= {"Back", "Catalog", "Open Folder", "starling.restart.native_mods"}
     if unknown:
         raise ValueError(f"{name}: unknown keys {unknown}")
     original.update(translations)

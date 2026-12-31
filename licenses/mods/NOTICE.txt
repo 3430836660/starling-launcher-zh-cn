@@ -1,0 +1,11 @@
+Starling 汉化版 · 模组下载补充说明
+
+本公益镜像免费提供作者发布的原始 .smod 文件，未修改模组。文件是 ZIP 格式，打开后可查阅源码、作者、许可证和第三方素材声明。署名和使用条件以所下载版本的 sunrise-mod.toml、LICENSE、COPYING、NOTICE 及附带说明为准。不同模组的许可各自独立。GPL-3.0.txt 是使用 GPLv3 或 LGPLv3 的源码包随附的补充许可副本，不改变其他作品的许可。
+
+Botania 原作者 Vazkii，https://botaniamod.net/ 。Botania for Sunrise 是第三方移植和改编作品，未经原作者背书。许可见 https://botaniamod.net/license.html 。
+Jade 原作者 Snownee，Sunrise 移植者 Joeypc6 等。CC BY-NC-SA 4.0，https://creativecommons.org/licenses/by-nc-sa/4.0/ 。
+Blood Magic 原作者 WayofTime，Sunrise 移植者 Joeypc6。CC BY 4.0，https://creativecommons.org/licenses/by/4.0/ 。
+Applied Energistics 2 原作者 TeamAppliedEnergistics，Sunrise 移植者 Joeypc6 等。含 CC BY-NC-SA 3.0 素材，https://creativecommons.org/licenses/by-nc-sa/3.0/ ，详见包内分项署名。
+Strangely Charming 中的 Enchanted Books: Re-covered 美术作品由 carl_classic 创作，CC BY-NC-ND 4.0，https://creativecommons.org/licenses/by-nc-nd/4.0/ 。
+非商业许可模组不得用于商业分发。请保留原作者声明，遵守每个包里的具体条款。
+

@@ -1,0 +1,1502 @@
+[
+  {
+    "id": "50dA9Sha",
+    "title": "生动动画（Fresh Animations）",
+    "summary": "让生物像宣传片里一样自然地移动、转身和互动。"
+  },
+  {
+    "id": "yfDziwn1",
+    "title": "钠模组语言包（Translations for Sodium）",
+    "summary": "为 Sodium（钠）补充非官方多语言翻译。"
+  },
+  {
+    "id": "uvpymuxq",
+    "title": "茂密树叶（Motschen's Better Leaves）",
+    "summary": "让树冠更蓬松，兼顾性能与模组兼容性。"
+  },
+  {
+    "id": "tN4E9NfV",
+    "title": "聊天举报说明（Chat Reporting Helper）",
+    "summary": "改写游戏中的提示，让玩家更容易理解举报功能。"
+  },
+  {
+    "id": "RRxvWKNC",
+    "title": "低矮火焰（Low On Fire）",
+    "summary": "降低着火时画面中的火焰高度，保留原版风格。"
+  },
+  {
+    "id": "slufHzC2",
+    "title": "灵动身姿（Fresh Moves）",
+    "summary": "通过 EMF 为玩家添加更细腻的角色动作。"
+  },
+  {
+    "id": "dspVZXKP",
+    "title": "快速草方块美化（Fast Better Grass）",
+    "summary": "让草方块等方块的侧面沿用顶部纹理，可搭配其他资源包。"
+  },
+  {
+    "id": "ItHr72Fy",
+    "title": "全亮视野（Fullbright UB）",
+    "summary": "让暗处也清晰可见，支持原版、钠和 OptiFine。"
+  },
+  {
+    "id": "YAVTU8mK",
+    "title": "生动动画扩展合集（Fresh Animations: Extensions）",
+    "summary": "整合生动动画作者发布的多款官方扩展。"
+  },
+  {
+    "id": "2YyNMled",
+    "title": "壮丽天空（Dramatic Skys）",
+    "summary": "用高清天空与写实云层改变天际景观。"
+  },
+  {
+    "id": "gfiYlQU0",
+    "title": "方可梦界面（Cobblemon Interface）",
+    "summary": "用方可梦风格重绘游戏界面，并替换相关音效。"
+  },
+  {
+    "id": "oL18adaQ",
+    "title": "发光矿石与连纹（New Glowing Ores）",
+    "summary": "让矿石在暗处更醒目，连成片时边框也会相连。"
+  },
+  {
+    "id": "6SLU7tS5",
+    "title": "原版深色模式（Default Dark Mode）",
+    "summary": "把 Java 版默认界面换成深色主题。"
+  },
+  {
+    "id": "UGEVQ6t9",
+    "title": "精致农作物（(Bee's) Fancy Crops）",
+    "summary": "美化农田里的作物，兼容部分模组作物。"
+  },
+  {
+    "id": "Va3BanZa",
+    "title": "方可梦小地图图标（E19 - Cobblemon Minimap Icons）",
+    "summary": "在 Xaero 小地图上用专属图标标注宝可梦。"
+  },
+  {
+    "id": "1jZGHJ05",
+    "title": "低火焰（Low Fire）",
+    "summary": "降低第一人称视角中的火焰，减少视野遮挡。"
+  },
+  {
+    "id": "A32gwfe8",
+    "title": "附魔工具描边（Enchantment Outlines）",
+    "summary": "为可附魔的工具添加轮廓线。"
+  },
+  {
+    "id": "rox3U8B6",
+    "title": "极简原版（Bare Bones）",
+    "summary": "用简洁的色块还原游戏宣传片的画面风格。"
+  },
+  {
+    "id": "d1nRD7RG",
+    "title": "程序员美术修复（Programmer Art Fix）",
+    "summary": "修补经典纹理与程序员美术资源包的显示问题。"
+  },
+  {
+    "id": "r4GILswZ",
+    "title": "忠实原版 64×（Faithful 64x）",
+    "summary": "将原版纹理的边长提升至四倍，补充更多细节。"
+  },
+  {
+    "id": "h6zxsNVF",
+    "title": "曼陀罗深色界面（Mandala's GUI - Dark mode）",
+    "summary": "用曼陀罗风格的深色主题重绘游戏菜单。"
+  },
+  {
+    "id": "5DF3hBIs",
+    "title": "方可梦界面模组扩展（Cobblemon Interface: Modded）",
+    "summary": "让更多模组界面适配方可梦主题。"
+  },
+  {
+    "id": "ti9KkMHm",
+    "title": "草地小花（Simple Grass Flowers）",
+    "summary": "为草地、灰化土、菌丝及下界菌岩点缀原版风格的小花。"
+  },
+  {
+    "id": "CZrLuVQo",
+    "title": "低盾牌（Low Shield）",
+    "summary": "降低手持盾牌的位置，让视野更开阔。"
+  },
+  {
+    "id": "6vhHOIKw",
+    "title": "附魔图标（Enchant Icons）",
+    "summary": "为附魔书和物品的附魔名称添加图标与颜色。"
+  },
+  {
+    "id": "ARGDWSQq",
+    "title": "方可梦训练家纹理增强（Radical Cobblemon Trainer Textures Plus）",
+    "summary": "为新版 Radical Cobblemon Trainers 补充训练家纹理。"
+  },
+  {
+    "id": "lIDAJAby",
+    "title": "方可梦待机动画（CobbleMotion - Animation Resource Pack）",
+    "summary": "让参与对战的宝可梦模型拥有自然的待机动作。"
+  },
+  {
+    "id": "SpgcWKWY",
+    "title": "方可梦发光矿石（Cobblemon Emissive Ores）",
+    "summary": "让方可梦矿石呈现发光效果，支持 Fabric 和 Forge。"
+  },
+  {
+    "id": "YLcccJCk",
+    "title": "胖丁电台（Puff Radio）",
+    "summary": "用历代宝可梦游戏的配乐替换部分游戏声音。"
+  },
+  {
+    "id": "60QZU8Md",
+    "title": "宝可梦原版战斗音乐（Original Pokemon Battle Music）",
+    "summary": "为方可梦 1.4 的对战加入宝可梦原作音乐。"
+  },
+  {
+    "id": "vtFYGarZ",
+    "title": "方可梦经典草丛（Cobblemon Classic Grass Pack）",
+    "summary": "用宝可梦系列的经典草丛风格装点方可梦世界。"
+  },
+  {
+    "id": "LWGq2eg6",
+    "title": "Xaero 地图图标（Icon Xaero's）",
+    "summary": "为 Xaero 世界地图和小地图补充多种模组图标。"
+  },
+  {
+    "id": "TAIMVZCL",
+    "title": "生动动画玩家扩展（Fresh Animations: Player Extension）",
+    "summary": "官方扩展，让玩家动作与生动动画的生物风格一致。"
+  },
+  {
+    "id": "xk007MaS",
+    "title": "宝可梦唱片（Poké Discs）",
+    "summary": "用宝可梦系列音乐替换原版唱片曲目。"
+  },
+  {
+    "id": "U5SedJ9S",
+    "title": "首领血条增强（Enhanced Boss Bars）",
+    "summary": "重新设计首领血条，让战斗信息更醒目。"
+  },
+  {
+    "id": "GFYCh249",
+    "title": "方可梦模型补全（Pokemans Pack [Cobblemon]）",
+    "summary": "为尚无官方模型的宝可梦补充模型。"
+  },
+  {
+    "id": "O2zhH8n8",
+    "title": "缤纷草丛（Os' Colorful Grasses）",
+    "summary": "让草丛更蓬松，可选高草、矮草、交叉造型或混合样式。"
+  },
+  {
+    "id": "7OFEgDS3",
+    "title": "方可梦立体钓竿（Cobblemon 3D Poke Rods）",
+    "summary": "为方可梦 1.6 的所有宝可梦钓竿添加立体模型。"
+  },
+  {
+    "id": "lYp6oiT3",
+    "title": "方可梦模型与动作重制（Hydro Reanimodel Pack [Cobblemon]）",
+    "summary": "补全缺失的宝可梦模型和动作，重做部分已有动画。"
+  },
+  {
+    "id": "odZZdRCE",
+    "title": "方可梦全图鉴与超级对战联动（Cobblemon: AllTheMons x Mega Showdown）",
+    "summary": "让全图鉴扩展与 Mega Showdown 一同使用。"
+  },
+  {
+    "id": "9pR04wDX",
+    "title": "玩家动作细化（Detailed Animations）",
+    "summary": "为玩家角色添加更细致的动作动画。"
+  },
+  {
+    "id": "w0TnApzs",
+    "title": "忠实原版 32×（Faithful 32x）",
+    "summary": "以两倍分辨率保留原版材质的质感。"
+  },
+  {
+    "id": "u4iPx1Dr",
+    "title": "生动动画地图图标（Icon Fresh）",
+    "summary": "让 Xaero 小地图和世界地图图标匹配生动动画。"
+  },
+  {
+    "id": "6udpuGCH",
+    "title": "附魔书外观增强（Even Better Enchants）",
+    "summary": "让不同附魔书拥有各自独特的纹理。"
+  },
+  {
+    "id": "nphazg3u",
+    "title": "探险者指南针结构汉化（Explorer's Compass structure Translation）",
+    "summary": "将探险者指南针中的结构名称翻译成中文。"
+  },
+  {
+    "id": "orfTV6nk",
+    "title": "高清原版 128×（Default HD 128x）",
+    "summary": "用 128× 高清材质重现经典原版风格。"
+  },
+  {
+    "id": "BJoffwm5",
+    "title": "舒适用品材质焕新（Comforts Modernized）",
+    "summary": "重绘 Comforts 模组物品，使其符合新版原版画风。"
+  },
+  {
+    "id": "8Ly9MKJa",
+    "title": "方可梦动态音乐（jor's Cobblemon Music Pack (Reactive Music)）",
+    "summary": "通过动态音乐模组，随场景播放历代宝可梦配乐。"
+  },
+  {
+    "id": "5vRvzDPO",
+    "title": "洗翠风格初始伙伴（Fully Hisuian Starters (Cobblemon)）",
+    "summary": "让洗翠地区初始宝可梦的外形呼应最终进化形态。"
+  },
+  {
+    "id": "ubCG349l",
+    "title": "方可梦模型与动画补充（MundialMons ReaniPack [CobbleMon]）",
+    "summary": "补充尚无模型的宝可梦，并重制部分宝可梦动作。"
+  },
+  {
+    "id": "O7z3QKAG",
+    "title": "界面图标（Icons）",
+    "summary": "为游戏各处的文字提示和界面添加图标。"
+  },
+  {
+    "id": "g4bSYbrU",
+    "title": "立体日月（Cubic Sun & Moon）",
+    "summary": "让太阳和月亮呈现立方体造型，可搭配部分天空模组。"
+  },
+  {
+    "id": "b8PVSzJC",
+    "title": "方可梦扩展（TDmon）",
+    "summary": "DiEn 制作的方可梦数据包。"
+  },
+  {
+    "id": "lewweaHO",
+    "title": "缤纷容器界面（Recolourful Containers GUI + HUD）",
+    "summary": "重绘容器菜单与状态栏，为不同界面搭配专属配色。"
+  },
+  {
+    "id": "tPtjib62",
+    "title": "盔甲纹饰预览（Visual: Armor Trims）",
+    "summary": "在背包里直接查看盔甲纹饰，适用于原版 1.21.5 及以上。"
+  },
+  {
+    "id": "XlqZTP4W",
+    "title": "圆形树干（Round Trees）",
+    "summary": "把方形树干改成更接近真实树木的圆形。"
+  },
+  {
+    "id": "chI5vWhB",
+    "title": "方可梦经典电脑壁纸（Canon PC Wallpapers [Cobblemon]）",
+    "summary": "为宝可梦存储电脑加入第三至第九世代的经典壁纸。"
+  },
+  {
+    "id": "BaY1UdGV",
+    "title": "独特深色界面（Unique Dark）",
+    "summary": "为工作方块设计专属深色菜单，支持约 80 个模组。"
+  },
+  {
+    "id": "PGGrfcvL",
+    "title": "精致灯笼（Better Lanterns）",
+    "summary": "用更细致的立体模型重制灯笼和锁链。"
+  },
+  {
+    "id": "BcyGAwlg",
+    "title": "传送石碑焕新（Fresh Waystones Texture）",
+    "summary": "美化传送石碑模组的方块纹理。"
+  },
+  {
+    "id": "khMbd0K1",
+    "title": "天空岛重生（FurSky Reborn）",
+    "summary": "为 Hypixel 空岛生存重绘材质，支持 1.21.11 和 26.x。"
+  },
+  {
+    "id": "PgpTtNoI",
+    "title": "立体作物重制（3D crops Revamped）",
+    "summary": "让田间作物拥有立体造型。"
+  },
+  {
+    "id": "TC6XISro",
+    "title": "伊布家族重塑（Eeveelutions Reimagined）",
+    "summary": "为伊布的进化形态重做模型，增加表情和动作。"
+  },
+  {
+    "id": "FA4ebMMU",
+    "title": "小型大写字体（qrafty's Capitalized Font）",
+    "summary": "用缩小的大写字母替代英文小写字母。"
+  },
+  {
+    "id": "d2srP5t3",
+    "title": "苦力怕焕新（AL's Creepers Revamped）",
+    "summary": "重绘苦力怕并加入更多外观变体。"
+  },
+  {
+    "id": "UinPYBF7",
+    "title": "写实音效增强（Enhanced Audio (Sound Pack)）",
+    "summary": "用更接近现实的声音替换游戏音效。"
+  },
+  {
+    "id": "CmEN0T1m",
+    "title": "精致花盆（Fresh Flower Pots）",
+    "summary": "为原版风格的花盆补充细节和多种造型。"
+  },
+  {
+    "id": "jKa9Ievs",
+    "title": "立体铁轨（RAY's 3D Rails）",
+    "summary": "为铁轨方块及其物品添加立体模型。"
+  },
+  {
+    "id": "NVBMhec4",
+    "title": "拳击动画增强（Hyper Punchy）",
+    "summary": "为 Punchy 模组补充动作效果。"
+  },
+  {
+    "id": "fR0AN6tJ",
+    "title": "方可梦壁纸扩展（[Cobblemon] Wallpapers Plus!）",
+    "summary": "加入来自宝可梦游戏、社区和集换式卡牌的壁纸。"
+  },
+  {
+    "id": "i05p3PCW",
+    "title": "经典下界岩调色（Better Old Netherrack）",
+    "summary": "柔化旧版下界岩纹理的色调，减少视觉疲劳。"
+  },
+  {
+    "id": "SEt2q8cl",
+    "title": "健谈村民（Vocal Villagers）",
+    "summary": "加入 43 种村民音效，保留原版村庄的声音风格。"
+  },
+  {
+    "id": "seu4hXOx",
+    "title": "海滩派对立体贝壳（[Let's Do] Seashells）",
+    "summary": "将海滩派对模组中的贝壳改为立体模型。"
+  },
+  {
+    "id": "UoLAbzII",
+    "title": "鲜活食物（Fresh Food）",
+    "summary": "加入立体食物模型和进食动画。"
+  },
+  {
+    "id": "ajENsjSi",
+    "title": "宝可梦训练家装扮（Jakotens' Pokémon Trainer Cosmetics!）",
+    "summary": "提供历代宝可梦主角的定制帽子与玩家皮肤。"
+  },
+  {
+    "id": "uBBepXuH",
+    "title": "动态物品（Animated Items）",
+    "summary": "为多种物品的纹理添加动画。"
+  },
+  {
+    "id": "OhzX8kDf",
+    "title": "饮食动画（Theone's Eating Animation Pack）",
+    "summary": "为可以吃喝的物品添加逐帧动画。"
+  },
+  {
+    "id": "sA6eDnQN",
+    "title": "夜视增强（Night Vision）",
+    "summary": "轻量夜视资源包，需要 Polytone 或 OptiFine。"
+  },
+  {
+    "id": "olO1TaXd",
+    "title": "写实材质 32×（Patrix 32x）",
+    "summary": "保留原版配色，使用专为光影设计的写实纹理。"
+  },
+  {
+    "id": "P4Y2W7Ny",
+    "title": "灾厄村民动画兼容（Drodi's Illagers x Fresh Animation）",
+    "summary": "让 Drodi 的灾厄村民与生动动画兼容。"
+  },
+  {
+    "id": "Uupo7yGf",
+    "title": "立体梯子（RAY's 3D Ladders）",
+    "summary": "让放置的梯子和物品栏里的梯子呈现立体外观。"
+  },
+  {
+    "id": "6gN7YVi7",
+    "title": "附魔书封面重绘（Enchanted Books: Re-covered）",
+    "summary": "为附魔书换上新的封面设计。"
+  },
+  {
+    "id": "LSmohupN",
+    "title": "灰烬幻想 16×（Ashen 16x）",
+    "summary": "以 16× 材质营造中世纪奇幻氛围。"
+  },
+  {
+    "id": "G5rf50k2",
+    "title": "舒适高清界面（CozyUI+）",
+    "summary": "用简洁柔和的高清风格重新设计游戏界面。"
+  },
+  {
+    "id": "vPaHlT2U",
+    "title": "玩家眼神动画（Just Expressions）",
+    "summary": "通过 EMF 为玩家加入生动动画风格的眼部动作。"
+  },
+  {
+    "id": "lctgpCsu",
+    "title": "生动动画细节扩展（Fresh Animations: Details）",
+    "summary": "为多种生物增加外观细节的官方扩展。"
+  },
+  {
+    "id": "VDTtLGSV",
+    "title": "精美附魔书（Beautiful Enchanted Books）",
+    "summary": "为不同附魔书设计更容易辨认的外观。"
+  },
+  {
+    "id": "kdch0Jxf",
+    "title": "枪械增强（Guns ++）",
+    "summary": "为原版生存和多人游戏提供枪械数据包，支持多个版本。"
+  },
+  {
+    "id": "23O9JVMV",
+    "title": "生动动画物件扩展（Fresh Animations: Objects）",
+    "summary": "官方扩展，让非生物实体也具有生动动画风格的动作。"
+  },
+  {
+    "id": "I1HDemew",
+    "title": "对战专用材质（Spunky PVP Texture Pack）",
+    "summary": "面向玩家对战和多人生存的定制材质包。"
+  },
+  {
+    "id": "l2nl8HQJ",
+    "title": "精致桶模型（Refined Buckets）",
+    "summary": "用更精细的立体模型重制各种桶。"
+  },
+  {
+    "id": "RvfAlf4Z",
+    "title": "红石微调（Redstone Tweaks）",
+    "summary": "改进红石元件的外观，让电路状态更容易观察。"
+  },
+  {
+    "id": "dIyWZMgP",
+    "title": "纯净无缝玻璃（Clean Connected Glass）",
+    "summary": "让相邻玻璃自然连接，移除中间的条纹。"
+  },
+  {
+    "id": "dzo7g60I",
+    "title": "王者之剑战利品箱适配（Excalibur | Lootr Support）",
+    "summary": "把 Lootr 模组纹理调整为王者之剑资源包的风格。"
+  },
+  {
+    "id": "p6lVqTvA",
+    "title": "海像素材质增强（Hypixel Plus）",
+    "summary": "为 Hypixel 服务器的空岛生存、起床战争等玩法重绘材质。"
+  },
+  {
+    "id": "ti9eZ3CP",
+    "title": "立体梯子重制（3D Ladders）",
+    "summary": "改进梯子的模型，让横档和支架更有立体感。"
+  },
+  {
+    "id": "mbndKTrW",
+    "title": "方可梦帽子美化（Cobblemon: Better Caps!）",
+    "summary": "改善方可梦中扁平的帽子造型。"
+  },
+  {
+    "id": "6GgEjSHS",
+    "title": "眨眼的末影之眼（Blinking Ender Eyes）",
+    "summary": "让末地传送门方块和末影之眼随机眨眼。"
+  },
+  {
+    "id": "X4S78Ho4",
+    "title": "立体灯笼与手持动画（Drigo 3D Lantern`s x Punchy）",
+    "summary": "添加立体灯笼和手持效果，兼容 Punchy。"
+  },
+  {
+    "id": "7WGFjJcv",
+    "title": "方可梦证章增强（Cobblemarks+ (Cobblemon)）",
+    "summary": "加入更多宝可梦证章并改善已有证章。"
+  },
+  {
+    "id": "srJbhHkf",
+    "title": "机械动力风格精妙背包（Create Style Sophisticated Backpacks）",
+    "summary": "让精妙背包采用机械动力的工业风格。"
+  },
+  {
+    "id": "Nyfj98b5",
+    "title": "无缝小径（Connected Paths）",
+    "summary": "借助 Continuity 模组让道路类方块的纹理彼此相连。"
+  },
+  {
+    "id": "v6u2uphV",
+    "title": "陶罐焕新（Repottery）",
+    "summary": "重新设计陶罐的外观，让陶器更有特色。"
+  },
+  {
+    "id": "VRS2YQn9",
+    "title": "生动动画发光扩展（Fresh Animations: Emissive）",
+    "summary": "官方扩展，让生动动画中的部分纹理呈现发光效果。"
+  },
+  {
+    "id": "ZyZknBVG",
+    "title": "环境特效增强（Visual Effects+）",
+    "summary": "随生物群系变换雾气颜色，加入定制粒子和天气效果。"
+  },
+  {
+    "id": "uXeEiQk1",
+    "title": "工具纹饰（Tool Trims）",
+    "summary": "在锻造台上为武器和工具添加纹饰，提供近两千种组合。"
+  },
+  {
+    "id": "NITh4Uod",
+    "title": "清晰物品栏高亮（Clearer Slot Highlight）",
+    "summary": "让当前选中的物品格更加醒目。"
+  },
+  {
+    "id": "GB2EXKpD",
+    "title": "轻柔天气音效（Gentler Weather Sounds）",
+    "summary": "用更柔和的声音替换雨声与雷声。"
+  },
+  {
+    "id": "voXQB5Hr",
+    "title": "思索者（Ponderer）",
+    "summary": "在游戏中编写思索教程，适合玩家和整合包制作者。"
+  },
+  {
+    "id": "LSBNL0rO",
+    "title": "小盾牌与小图腾（Small Shield & Totem）",
+    "summary": "缩小盾牌、图腾和图腾触发动画，支持自定义图腾纹理。"
+  },
+  {
+    "id": "Srw5RQ6k",
+    "title": "原版细节增强（xali's Enhanced Vanilla）",
+    "summary": "在不明显改变原版观感的前提下润色材质。"
+  },
+  {
+    "id": "TRUXOjZf",
+    "title": "火把焕新（Weskerson's Torches）",
+    "summary": "重绘火把纹理，为光源补充更多细节。"
+  },
+  {
+    "id": "A8aBf1Xa",
+    "title": "原版立体写实材质（rotrBLOCKS）",
+    "summary": "通过物理渲染与视差映射增添凹凸质感，保留原版风格。"
+  },
+  {
+    "id": "pUsTu0Hi",
+    "title": "立体手持物品（Weskerson's 3D Items）",
+    "summary": "为工具和手持物品加入立体造型，保留二维物品图标。"
+  },
+  {
+    "id": "j4jO6gCp",
+    "title": "彩虹附魔光效（Rainbow Enchantment Glint）",
+    "summary": "让所有附魔物品闪烁彩虹色光芒。"
+  },
+  {
+    "id": "6AXoO5ip",
+    "title": "繁茂树叶（Better Leaves）",
+    "summary": "无需额外模组，让树叶呈现蓬松茂密的外观。"
+  },
+  {
+    "id": "iKIcN9kc",
+    "title": "僵尸重制动画兼容（AL's Zombies Revamped x Fresh Animations）",
+    "summary": "让 AL 的僵尸重制与生动动画兼容。"
+  },
+  {
+    "id": "RQUfNOVH",
+    "title": "猪灵重制动画兼容（AL's Piglins Revamped x Fresh Animations）",
+    "summary": "让 AL 的猪灵重制与生动动画兼容。"
+  },
+  {
+    "id": "OL1EGja1",
+    "title": "蓝色下界合金（Blue Netherite）",
+    "summary": "用蓝色标记让寻找下界合金原料更方便。"
+  },
+  {
+    "id": "8bf2GogI",
+    "title": "原版体验增强（Vanilla Experience+）",
+    "summary": "保留原版风格，修复并润色多处视觉细节。"
+  },
+  {
+    "id": "Ik2kfsWC",
+    "title": "盔甲架焕新（AL's Armor Stands Revamped）",
+    "summary": "重新设计盔甲架并加入更多造型。"
+  },
+  {
+    "id": "hKfXoTiT",
+    "title": "紫霞小地图边框（Purpura Skies: Xaero's Minimap Frame）",
+    "summary": "为 Xaero 小地图换上适合温馨主题的边框。"
+  },
+  {
+    "id": "ZbZNRA1g",
+    "title": "首领焕新（Boss Refreshed）",
+    "summary": "重新诠释游戏中各位首领的外观。"
+  },
+  {
+    "id": "hFoOkEdk",
+    "title": "精致床铺（Fancy Beds）",
+    "summary": "为床铺增添细节和可爱的装饰。"
+  },
+  {
+    "id": "X2XuCI6o",
+    "title": "玻璃底船 32×（Glass Bottom Boat [32x]）",
+    "summary": "采用忠实原版风格，透过玻璃船底观察水下世界。"
+  },
+  {
+    "id": "PUUpX2qq",
+    "title": "轻灵材质（Alacrity）",
+    "summary": "注重细节的 32× 资源包。"
+  },
+  {
+    "id": "Q2JYZUmr",
+    "title": "地下城暴击音效（Dungeons Crit Sound）",
+    "summary": "用《我的世界：地下城》的暴击声替换原版音效。"
+  },
+  {
+    "id": "Symh7COQ",
+    "title": "机械动力风格简易存储网络（Created Simple Storage Network）",
+    "summary": "用机械动力风格重绘简易存储网络的材质。"
+  },
+  {
+    "id": "3sV1gvyJ",
+    "title": "沉浸式界面（Immersive Interfaces）",
+    "summary": "全面重绘游戏菜单及交互界面。"
+  },
+  {
+    "id": "ZORRtxtz",
+    "title": "地下城风格首领血条（AL's Dungeons Boss Bars）",
+    "summary": "把首领血条改为《我的世界：地下城》的样式。"
+  },
+  {
+    "id": "XZhhYcY0",
+    "title": "骷髅物理动画（Fresh Skeleton Physics）",
+    "summary": "为骷髅加入物理效果，支持生动动画。"
+  },
+  {
+    "id": "LukwUauE",
+    "title": "精致立体床铺（Better 3D Beds）",
+    "summary": "通过立体模型改善床铺外观。"
+  },
+  {
+    "id": "BrcYkHFu",
+    "title": "精致花盆随机旋转（Fresh Flower Pots: Rotated）",
+    "summary": "让精致花盆随机偏转一个小角度，摆放更自然。"
+  },
+  {
+    "id": "Ed25eRJG",
+    "title": "空岛深色界面（Skyblock Dark UI）",
+    "summary": "为新版游戏中的 Hypixel 空岛生存提供深色界面。"
+  },
+  {
+    "id": "ERTkxp3u",
+    "title": "末影人重制动画兼容（AL's Enderman Revamped x Fresh Animations）",
+    "summary": "让 AL 的末影人重制与生动动画兼容。"
+  },
+  {
+    "id": "uCy5P8TZ",
+    "title": "黏土雕塑 512×（Clayful 512x）",
+    "summary": "以 512× 材质营造手工黏土雕塑般的质感。"
+  },
+  {
+    "id": "S6XROiqp",
+    "title": "红石辅助（RedstoneAuxiliary）",
+    "summary": "直观显示红石元件信息，方便查看电路状态。"
+  },
+  {
+    "id": "ih5VCK3n",
+    "title": "水晶对战必备（CPVP Essentials ( Crystal PvP )）",
+    "summary": "为末地水晶对战优化物品和战斗画面。"
+  },
+  {
+    "id": "pQHHONnS",
+    "title": "轻量茂密树叶（Optimized Bushy Leaves）",
+    "summary": "在保留树叶蓬松效果的同时减少渲染开销。"
+  },
+  {
+    "id": "36ri01j6",
+    "title": "多彩悦灵动画兼容（Assorted Allays x Fresh Animations）",
+    "summary": "让不同外观的悦灵也能使用生动动画。"
+  },
+  {
+    "id": "Sb5mtr2w",
+    "title": "立体桶（Fresh Buckets）",
+    "summary": "为游戏中的桶加入立体模型。"
+  },
+  {
+    "id": "u6RWzf7M",
+    "title": "旁观模式透视（Xray (Spectator X Ray)）",
+    "summary": "配合旁观模式查看地层和地下结构。"
+  },
+  {
+    "id": "1MyOrwfu",
+    "title": "鹦鹉螺立体材质（Nautilus 3D）",
+    "summary": "以原版风格的立体模型丰富方块细节。"
+  },
+  {
+    "id": "3OubkaKd",
+    "title": "立体竹笋（3D Bamboo Shoots）",
+    "summary": "让刚萌发的竹笋拥有立体模型。"
+  },
+  {
+    "id": "nOD7MgEz",
+    "title": "生动动画模组兼容（Fresh Compats）",
+    "summary": "为锦致装饰等模组的部分生物适配生动动画。"
+  },
+  {
+    "id": "aqKnWmBf",
+    "title": "生动动画蜘蛛扩展（Fresh Animations: Spiders）",
+    "summary": "官方扩展，重新设计蜘蛛外观和动作。"
+  },
+  {
+    "id": "m3tqASqD",
+    "title": "附魔工具发光（Enchantment Glows）",
+    "summary": "为附魔工具添加发光效果。"
+  },
+  {
+    "id": "wyzOam9h",
+    "title": "立体花草（Fresh Flowers and Plants）",
+    "summary": "为花卉和其他植物加入立体模型。"
+  },
+  {
+    "id": "pbipt9Sm",
+    "title": "原版新意（looshy）",
+    "summary": "换一种风格表现默认材质，偶尔还能发现猫咪元素。"
+  },
+  {
+    "id": "TpNvnvBO",
+    "title": "自然甘蔗（Ray's Better Sugarcane）",
+    "summary": "让甘蔗的外观更自然。"
+  },
+  {
+    "id": "Q1DELmr6",
+    "title": "骷髅重制动画兼容（AL's Skeletons Revamped x Fresh Animations）",
+    "summary": "让 AL 的骷髅重制与生动动画兼容。"
+  },
+  {
+    "id": "Fn2kXmlX",
+    "title": "长眼睛的刷怪蛋（Eggs N Eyes）",
+    "summary": "为大多数新版刷怪蛋画上眼睛。"
+  },
+  {
+    "id": "uFGhGxal",
+    "title": "对战准星（PvP Crosshair）",
+    "summary": "为玩家对战设计的准星，提供多个版本。"
+  },
+  {
+    "id": "PivlO0XW",
+    "title": "泰迪熊图腾（Teddy Totems）",
+    "summary": "把副手的不死图腾换成可爱的小熊。"
+  },
+  {
+    "id": "VAUIRQKk",
+    "title": "烈焰人动画兼容（Drodi's Blazes x Fresh Animations）",
+    "summary": "让 Drodi 的烈焰人与生动动画兼容。"
+  },
+  {
+    "id": "AhPf2E1u",
+    "title": "生动动画苦力怕扩展（Fresh Animations: Creepers）",
+    "summary": "官方扩展，给苦力怕换上适配生动动画的新造型。"
+  },
+  {
+    "id": "uudmIrRl",
+    "title": "天境重塑（Aether: Regenerated）",
+    "summary": "为天境模组重新设计材质风格。"
+  },
+  {
+    "id": "CKEXt2kF",
+    "title": "模组重名修正（The Rename Compat Project）",
+    "summary": "为多个模组里的同名物品改名，方便辨认枫木、香蒲和银等材料。"
+  },
+  {
+    "id": "8vfIIrYM",
+    "title": "曼陀罗深色界面模组适配（(Unofficial) Mandala's GUI - Dark Mode Mod Compatibility）",
+    "summary": "为曼陀罗深色界面补充非官方模组支持。"
+  },
+  {
+    "id": "4ueVo9s5",
+    "title": "红石显示增强（XK Redstone Display）",
+    "summary": "改善红石元件的状态显示。"
+  },
+  {
+    "id": "r5NZGoUN",
+    "title": "行星天空（planet）",
+    "summary": "替换太阳、月亮等天体的纹理。"
+  },
+  {
+    "id": "lBQSreft",
+    "title": "重燃之火（Fire Rekindled）",
+    "summary": "重做并补充多种动态纹理，支持物理渲染。"
+  },
+  {
+    "id": "5aPp18Lx",
+    "title": "轻量原版立体材质（3D Default）",
+    "summary": "为原版风格的方块添加轻量立体模型。"
+  },
+  {
+    "id": "TjOXlt9Y",
+    "title": "原版无缝纹理（Midnighttigger's Default Connected Textures）",
+    "summary": "通过 Fusion 模组让相邻方块的纹理自然衔接。"
+  },
+  {
+    "id": "405SacPR",
+    "title": "真正的立体物品（Actually 3D Stuff）",
+    "summary": "用立体模型为游戏物品增添细节。"
+  },
+  {
+    "id": "fkEvrT75",
+    "title": "铜工具氧化（Tixul's Oxidizing Copper Tools）",
+    "summary": "铜制工具会随着耐久度降低逐渐变色氧化。"
+  },
+  {
+    "id": "jLzGG7fO",
+    "title": "灾变界面重绘（L_Ender 's Cataclysm Reimagined）",
+    "summary": "将灾变模组中厚重的立体界面图标改为经典平面样式。"
+  },
+  {
+    "id": "DCHWs5EF",
+    "title": "极简原版动画兼容（Bare Bones x Fresh Animations）",
+    "summary": "让极简原版材质与生动动画搭配使用。"
+  },
+  {
+    "id": "F4TxEYXe",
+    "title": "方可梦额外动画（Winterglide's Extra Animations [Cobblemon]）",
+    "summary": "重制多种宝可梦动作，也可作为数据包使用。"
+  },
+  {
+    "id": "pfnQDIWs",
+    "title": "火把重塑（Torches Reimagined）",
+    "summary": "重新设计火把的外观。"
+  },
+  {
+    "id": "Mddj0vpG",
+    "title": "灰烬幻想简洁树叶（Ashen Simple Foliage）",
+    "summary": "移除灰烬幻想 16× 的蓬松树叶效果。"
+  },
+  {
+    "id": "tlu98af9",
+    "title": "附魔图标罗马数字（Roman Numerals for Enchant Icons）",
+    "summary": "将附魔图标中的数字替换为罗马数字。"
+  },
+  {
+    "id": "iQRsGaVM",
+    "title": "移除南瓜遮挡（No Pumpkin Blur）",
+    "summary": "戴上雕刻南瓜时不再被南瓜面罩挡住视野。"
+  },
+  {
+    "id": "GQGN9FhO",
+    "title": "灰烬幻想生物模型（Ashen Custom Mobs）",
+    "summary": "为灰烬幻想 16× 提供定制生物模型。"
+  },
+  {
+    "id": "UldQM8wd",
+    "title": "空岛夜间模式（Skyblock Dark Mode）",
+    "summary": "为 Hypixel 空岛生存提供更柔和的深色主题。"
+  },
+  {
+    "id": "O7XvzQkN",
+    "title": "灰烬幻想模组适配（已弃用）（Ashen 16x Mod Compatibility [DEPRECATED]）",
+    "summary": "为灰烬幻想 16× 补充多种社区模组的材质，已停止维护。"
+  },
+  {
+    "id": "rpaqVyiI",
+    "title": "灰烬幻想生物动画兼容（Ashen Custom Mobs x Fresh Animations）",
+    "summary": "让灰烬幻想的定制生物模型支持生动动画。"
+  },
+  {
+    "id": "qdNj7A1T",
+    "title": "立体音乐唱片（Fresh Music Discs）",
+    "summary": "让音乐唱片拥有立体模型。"
+  },
+  {
+    "id": "gYMyxfkI",
+    "title": "悬浮立体时钟（Pop-out Clocks）",
+    "summary": "让放入物品展示框的时钟呈现立体效果。"
+  },
+  {
+    "id": "BFzJ6aQL",
+    "title": "黄金年代基础包（Golden Days Base）",
+    "summary": "还原早期版本的材质、光照与物品名称。"
+  },
+  {
+    "id": "ARf3yR3v",
+    "title": "灰烬幻想粒子适配（Ashen + Visuality Support）",
+    "summary": "使 Visuality 的粒子效果与灰烬幻想 16× 相协调。"
+  },
+  {
+    "id": "NPzwNDRa",
+    "title": "冰雪消融（defrosted）",
+    "summary": "清爽简洁的材质风格，另有粉色版本。"
+  },
+  {
+    "id": "Bw7Oyi0i",
+    "title": "灰烬幻想未探之境适配（Ashen + Regions Unexplored Support）",
+    "summary": "为未探之境模组提供灰烬幻想风格的基础纹理。"
+  },
+  {
+    "id": "4zlIFp4J",
+    "title": "曼陀罗界面原版准星（Mandala's GUI Vanilla Crosshair）",
+    "summary": "使用曼陀罗界面的同时保留原版准星。"
+  },
+  {
+    "id": "ur1ZuVtB",
+    "title": "灰烬幻想更好的末地适配（Ashen + Better End Support）",
+    "summary": "让更好的末地采用灰烬幻想风格的基础纹理。"
+  },
+  {
+    "id": "LxWe8vLh",
+    "title": "灰烬幻想休闲系列适配（Ashen + Let's Do Support）",
+    "summary": "为 Let's Do 系列模组提供灰烬幻想风格的基础纹理。"
+  },
+  {
+    "id": "OBC8zhs4",
+    "title": "Xaero 地图汉化（Xaero's Map Translation）",
+    "summary": "为 Xaero 小地图、世界地图和更好的对战提供简体中文翻译。"
+  },
+  {
+    "id": "MnivJnH2",
+    "title": "灰烬幻想进阶下界合金适配（Ashen + Advanced Netherite Support）",
+    "summary": "为进阶下界合金模组补充灰烬幻想风格的基础纹理。"
+  },
+  {
+    "id": "cWBm5y89",
+    "title": "灰烬幻想诡异末地适配（Ashen + Eldritch End Support）",
+    "summary": "为诡异末地模组补充灰烬幻想风格的基础纹理。"
+  },
+  {
+    "id": "i7bc1xcI",
+    "title": "战利品箱重绘（Elysia Presents: Lootr）",
+    "summary": "重新设计 Lootr 模组的战利品容器材质。"
+  },
+  {
+    "id": "shhv3Jy5",
+    "title": "灰烬幻想进食动画适配（Ashen + Eating Animation Support）",
+    "summary": "让进食动画模组适配灰烬幻想 16×。"
+  },
+  {
+    "id": "Ik3Z3RFx",
+    "title": "立体纹饰模板（Fyoncle's 3D Trims）",
+    "summary": "在第一人称视角中显示立体的盔甲纹饰模板。"
+  },
+  {
+    "id": "MzJXcuh9",
+    "title": "方可梦盒子壁纸（Cobblemon Box Wallpapers）",
+    "summary": "还原《钻石／珍珠／白金》中的 32 款宝可梦盒子壁纸。"
+  },
+  {
+    "id": "3xf3eGxN",
+    "title": "宝可梦重铸原声带（The Pixelmon OST）",
+    "summary": "收录 Chris Geddes 为宝可梦重铸模组创作的原声音乐。"
+  },
+  {
+    "id": "Eaoat5E0",
+    "title": "骷髅重制经典面孔（已停更）（[OLD] AL's Skeletons Revamped: Classic Faces）",
+    "summary": "为旧版骷髅重制恢复经典面部造型。"
+  },
+  {
+    "id": "6vTt8GmW",
+    "title": "蝎子与螃蟹动画兼容（AL's Scorpions & Crabs x Fresh Animations）",
+    "summary": "让 AL 的蝎子与螃蟹模组支持生动动画。"
+  },
+  {
+    "id": "PuwwhnS7",
+    "title": "精致立体附魔书（Bray & Cyber's Better, Fresher 3D Books）",
+    "summary": "为各种附魔书设计立体书本模型。"
+  },
+  {
+    "id": "XBG9JHVh",
+    "title": "空岛附魔书美化（Sophie's Hypixel Skyblock Enchants）",
+    "summary": "为 Hypixel 空岛生存中的附魔书添加专属纹理。"
+  },
+  {
+    "id": "hwexxTUf",
+    "title": "更多洞穴音效（More Cave Sounds）",
+    "summary": "增加洞穴环境音，让地下探险时的声音更丰富。"
+  },
+  {
+    "id": "Vo7pxueF",
+    "title": "高清原版 512×（Default HD 512x）",
+    "summary": "以 512× 高清纹理呈现经典原版风格。"
+  },
+  {
+    "id": "T4pK4GiQ",
+    "title": "生动动画箭袋扩展（Fresh Animations: Quivers）",
+    "summary": "官方扩展，给骷髅背上适配生动动画的箭袋。"
+  },
+  {
+    "id": "bwYhZ5Le",
+    "title": "立体箭矢（Traben's 3D Arrow models）",
+    "summary": "让射出的箭与物品图标外观一致，可搭配 16× 材质。"
+  },
+  {
+    "id": "TGMhAZ8V",
+    "title": "活泼海龟壳（Lively Turtle Helmet）",
+    "summary": "让戴在头上的海龟壳显得活灵活现。"
+  },
+  {
+    "id": "4YkvO5Rp",
+    "title": "奇趣风景（Whimscape）",
+    "summary": "以清新的 16× 像素画风重绘熟悉的世界。"
+  },
+  {
+    "id": "kS4FsCxd",
+    "title": "磁带唱片（Cassette Music Disc）",
+    "summary": "把音乐唱片换成小巧的盒式磁带。"
+  },
+  {
+    "id": "ukVOzUX4",
+    "title": "茂密灌木（Bushier Bushes）",
+    "summary": "让各种灌木看起来更加浓密。"
+  },
+  {
+    "id": "JV5dvqVX",
+    "title": "方可梦全图鉴（Cobblemon: AllTheMons）",
+    "summary": "经作者授权整合多个方可梦数据包，扩充宝可梦阵容。"
+  },
+  {
+    "id": "wRGAqH6L",
+    "title": "休闲系列像素模型（Pixel Perfect [Let's Do Addon]）",
+    "summary": "调整 Let's Do 系列部分物品模型，让它们更贴近物品图标。"
+  },
+  {
+    "id": "nvZcjWQN",
+    "title": "王者之剑农夫乐事适配（Excalibur | Farmer's Delight Support）",
+    "summary": "重绘农夫乐事的纹理，适配王者之剑资源包。"
+  },
+  {
+    "id": "VsX5R47V",
+    "title": "灰烬幻想原声带适配（Ashen + Prominence Original Soundtrack Support）",
+    "summary": "为 Prominence 原声带提供灰烬幻想 16× 兼容材质。"
+  },
+  {
+    "id": "FsygnwFm",
+    "title": "醒目矿石（Visible Ores）",
+    "summary": "用发光边框突出矿石，便于在岩壁中发现矿脉。"
+  },
+  {
+    "id": "Jcn48XeJ",
+    "title": "繁花静谧界面（Bloom & Serenity UI）",
+    "summary": "重新设计原版菜单和操作界面。"
+  },
+  {
+    "id": "qfYE1L5z",
+    "title": "微光矿石（Subtly Glowing Ores）",
+    "summary": "为矿石勾勒柔和的彩色发光边缘，兼容多数资源包。"
+  },
+  {
+    "id": "PTSGmxET",
+    "title": "高清原版免费版 32×（Prime's HD Textures FREE [32x]）",
+    "summary": "在原版基础上重绘高清纹理，支持物理渲染。"
+  },
+  {
+    "id": "ZmyjTSjb",
+    "title": "迷你物品（Mini Items）",
+    "summary": "将手持物品缩小一半，减少画面遮挡。"
+  },
+  {
+    "id": "UcJLRrS4",
+    "title": "云端方可梦模型（CloudMons 【Cobblemon】）",
+    "summary": "为尚无模型的部分宝可梦补充造型。"
+  },
+  {
+    "id": "nEIVEFEF",
+    "title": "无雾视野（No Fog）",
+    "summary": "移除主世界、下界和末地的远景雾气，无需额外模组。"
+  },
+  {
+    "id": "ta5dy0aA",
+    "title": "重塑世界（Reimagined）",
+    "summary": "用新的美术风格重新诠释原版世界。"
+  },
+  {
+    "id": "SrktyNSI",
+    "title": "模组刷怪蛋焕新（Modded Omelet - Modern Spawn Eggs）",
+    "summary": "把新版刷怪蛋样式带到旧版本，并适配模组生物。"
+  },
+  {
+    "id": "FRSckbRo",
+    "title": "经典立体材质（Classic 3D）",
+    "summary": "保留经典画风，为方块和物品重做立体模型。"
+  },
+  {
+    "id": "J0bGM0Lw",
+    "title": "定制战利品箱（Prominence's Custom Lootr Chests）",
+    "summary": "让 Lootr 战利品箱采用 Prominence 的美术风格。"
+  },
+  {
+    "id": "zMki5qeL",
+    "title": "法术之刃霜寒套装（Spellblades' Frosty Deathchill）",
+    "summary": "以死亡骑士为灵感重绘死亡之寒盔甲。"
+  },
+  {
+    "id": "abPebRRB",
+    "title": "简易刀剑重铸（Simply Swords Reforged）",
+    "summary": "重新设计简易刀剑模组中所有独特武器的模型。"
+  },
+  {
+    "id": "mEoXNmGB",
+    "title": "法术强度属性西班牙语包（[HTP] Spell Power Attributes | Spanish Translation Pack）",
+    "summary": "为法术强度属性模组提供多种地区的非官方西班牙语翻译。"
+  },
+  {
+    "id": "Q9KwAZ06",
+    "title": "原版图像重绘（Resprited）",
+    "summary": "在保留原版风格的基础上重绘像素图像。"
+  },
+  {
+    "id": "KTpX4dHT",
+    "title": "祈咒术西班牙语包（[HTP] Invocations | Spanish Translation Pack）",
+    "summary": "为祈咒术模组提供多种地区的非官方西班牙语翻译。"
+  },
+  {
+    "id": "P1pCfFcQ",
+    "title": "立体收纳袋（Ben's Bundles）",
+    "summary": "手持时显示立体收纳袋，物品栏内保留原版平面图标。"
+  },
+  {
+    "id": "66pREOkb",
+    "title": "死亡细胞西班牙语包（[HTP] Minecells | Spanish Translation Pack）",
+    "summary": "为死亡细胞模组提供多种地区的非官方西班牙语翻译。"
+  },
+  {
+    "id": "HfNmMQ9E",
+    "title": "星尘实验室闪光扩展（Sparkles: Stardust Labs Resourcepack）",
+    "summary": "星尘实验室系列项目的可选资源包，补充本地化等内容。"
+  },
+  {
+    "id": "flwLm9de",
+    "title": "恶魂的泪与笑（Tears & Cheers - Ghast Revamp）",
+    "summary": "调整恶魂和快乐恶魂的造型，使两者表情更鲜明。"
+  },
+  {
+    "id": "NmfLbiMs",
+    "title": "流畅拳击动画（Untitled Punchy）",
+    "summary": "为 Punchy 加入更炫丽流畅的动作。"
+  },
+  {
+    "id": "gUPVFYEV",
+    "title": "更好的考古西班牙语包（[HTP] Better Archeology | Spanish Translation Pack）",
+    "summary": "为更好的考古模组提供多种地区的非官方西班牙语翻译。"
+  },
+  {
+    "id": "ExYShKjJ",
+    "title": "应用能源重绘（Re-Applied）",
+    "summary": "重新设计应用能源 2 的材质与外观。"
+  },
+  {
+    "id": "UlSCqtop",
+    "title": "配饰西班牙语包（[HTP] Accessories | Spanish Translation Pack）",
+    "summary": "为配饰模组提供多种地区的非官方西班牙语翻译。"
+  },
+  {
+    "id": "Dp3twuO6",
+    "title": "死亡细胞立体武器（Mine Cells - 3D Weapons Pack）",
+    "summary": "为死亡细胞模组提供另一套立体武器模型。"
+  },
+  {
+    "id": "XsLCz9bM",
+    "title": "原版风格药水（Almost Vanilla Potions）",
+    "summary": "为不同药水设计各具特色的原版风格外观。"
+  },
+  {
+    "id": "ZeRQIPEB",
+    "title": "灰烬幻想简洁玻璃（Ashen Simple Glass）",
+    "summary": "简化灰烬幻想的染色玻璃纹理，使其更接近原版。"
+  },
+  {
+    "id": "dFvHIKTY",
+    "title": "方可梦自由庭园（Cobblemon: Liberty Garden）",
+    "summary": "将象征胜利的宝可梦比克提尼带入方块世界。"
+  },
+  {
+    "id": "X6z8Zn11",
+    "title": "机械动力风格精致存储（Aures - Create Style for Refined Storage）",
+    "summary": "用黄铜色调重绘精致存储模组的设备和容器。"
+  },
+  {
+    "id": "nIWYcvUG",
+    "title": "精致花盆模组兼容（Fresh Flower Pots: Compats）",
+    "summary": "为精致花盆增加其他模组的兼容支持。"
+  },
+  {
+    "id": "rk1nx6Gr",
+    "title": "诡异画廊（Tax' Creepy Artist）",
+    "summary": "把原版画作替换成氛围诡异的绘画。"
+  },
+  {
+    "id": "wmXxr9ku",
+    "title": "现代准星（Aimz Better Crosshair）",
+    "summary": "用简洁的现代样式替换原版准星。"
+  },
+  {
+    "id": "PsMUgCo5",
+    "title": "超写实天空（Hyper Realistic Sky）",
+    "summary": "提供多种写实天空效果和丰富的天空样式。"
+  },
+  {
+    "id": "jJAtxomy",
+    "title": "仅保留 C418 音乐（C418 Songs Only）",
+    "summary": "移除其他作者的背景音乐，只播放 C418 的曲目。"
+  },
+  {
+    "id": "3BPM3cU5",
+    "title": "柔和深色界面（Dark Smooth GUI）",
+    "summary": "给原版和多种模组的菜单换上柔和的深色主题。"
+  },
+  {
+    "id": "hJAzl1Bs",
+    "title": "王者之剑（Excalibur）",
+    "summary": "用中世纪奇幻风格重绘游戏世界。"
+  },
+  {
+    "id": "aNcOVoD7",
+    "title": "物理渲染增强（SPBR）",
+    "summary": "基于 VNR 的材质包，为方块加入物理材质和视差效果。"
+  },
+  {
+    "id": "zJqtIRfZ",
+    "title": "小巧手持物品（Small Held Items）",
+    "summary": "缩小手中显示的物品与方块模型，减少遮挡。"
+  },
+  {
+    "id": "BpaObV8j",
+    "title": "对战短剑（PvP Swords）",
+    "summary": "缩短并缩小剑的纹理，让对战时的视野更开阔。"
+  },
+  {
+    "id": "frGHdTp1",
+    "title": "方可梦帽饰与武器（CobbleHats & More !）",
+    "summary": "加入多款宝可梦主题的帽子与武器。"
+  },
+  {
+    "id": "L85p0yMA",
+    "title": "彩色容器菜单（Colourful containers GUI）",
+    "summary": "为不同容器设计与其外观相配的操作菜单。"
+  },
+  {
+    "id": "ivUZsvzp",
+    "title": "火焰粒子美化（Better Flame Particles）",
+    "summary": "替换普通火焰、灵魂火焰和铜火焰的粒子效果。"
+  },
+  {
+    "id": "WkLr6o3M",
+    "title": "发光立体盔甲（Glowing 3D Armor）",
+    "summary": "重做盔甲与马铠的立体模型，加入发光细节。"
+  },
+  {
+    "id": "S1rcrDD7",
+    "title": "无缝纹理重制（Connected Textures (CTM) Overhaul）",
+    "summary": "为多种原版方块添加相邻纹理连接效果。"
+  },
+  {
+    "id": "AFl4lkap",
+    "title": "汤姆的简易存储重绘（Re-Imagine-Tom-Simple-Storage）",
+    "summary": "让汤姆的简易存储模组更贴近原版材质风格。"
+  },
+  {
+    "id": "M6aa729D",
+    "title": "精致火把（Refined Torches）",
+    "summary": "重绘火把、营火和灯笼，兼顾部分模组光源。"
+  },
+  {
+    "id": "kuutk8OW",
+    "title": "立体手持盔甲（Just 3D Armors HMI）",
+    "summary": "通过 Hold My Items 以立体模型展示手中的盔甲。"
+  },
+  {
+    "id": "LGnScTVE",
+    "title": "发光立体图腾（Glowing 3D Totem）",
+    "summary": "为不死图腾重做发光立体模型，兼容 Punchy。"
+  },
+  {
+    "id": "GY1qsy2O",
+    "title": "精致弓箭（Bray's Better Bow & Arrows）",
+    "summary": "让弓和弩在装填、发射时显示立体箭矢。"
+  },
+  {
+    "id": "cIbVOeXJ",
+    "title": "故事模式云朵（Story Mode Clouds）",
+    "summary": "把《我的世界：故事模式》的云朵样式带入游戏。"
+  },
+  {
+    "id": "hTdhcjMu",
+    "title": "蓝电线",
+    "summary": "用高对比度的蓝色红石线帮助辨别电路通电状态。"
+  },
+  {
+    "id": "PhNI4al6",
+    "title": "盔甲纹饰兼容（Armor Trim Compat）",
+    "summary": "让不同模组的盔甲纹饰和纹饰材料可以搭配使用。"
+  },
+  {
+    "id": "1OR06fW9",
+    "title": "立体挽具动画兼容（3D Harnesses x Fresh Animations）",
+    "summary": "让立体挽具模型支持生动动画。"
+  },
+  {
+    "id": "o9KMjwmh",
+    "title": "更协调的 BetterX（Better BetterX）",
+    "summary": "调整部分 BetterX 材质，使其与其他模组更加协调。"
+  },
+  {
+    "id": "8kTnLnGL",
+    "title": "动漫天空对战材质（PVP zegarn+Anime sky）",
+    "summary": "搭配深色界面、自定义天空、简洁状态栏和准星。"
+  },
+  {
+    "id": "gx2HeuWD",
+    "title": "程序员美术延续计划（Programmer Art Continuation Project）",
+    "summary": "为 1.13 到 1.21 及后续版本的新内容补绘经典材质。"
+  },
+  {
+    "id": "ZtzFTQ38",
+    "title": "马铠与配件动画兼容（Horse Armor & Stuff x Fresh Animations）",
+    "summary": "让马铠与配件资源包支持生动动画。"
+  },
+  {
+    "id": "r9aFsDLk",
+    "title": "立体重锤（Mace but 3D）",
+    "summary": "手持重锤时显示简洁的立体模型。"
+  },
+  {
+    "id": "zxQU2hT0",
+    "title": "僵尸翻新动画兼容（Bray's Zombie Overhaul x Fresh Animations）",
+    "summary": "让 Bray 的僵尸翻新资源包与生动动画兼容。"
+  },
+  {
+    "id": "rn9jJfqv",
+    "title": "奇趣饰品重绘（Things Retextured）",
+    "summary": "微调奇趣饰品模组的大部分纹理，使风格更协调。"
+  },
+  {
+    "id": "XeOpZZbx",
+    "title": "黏土雕塑 256×（Clayful 256x）",
+    "summary": "以 256× 材质营造手工黏土雕塑般的质感。"
+  },
+  {
+    "id": "gLbwPaHh",
+    "title": "附魔台魔法阵（Enchanting Table Magic Circle）",
+    "summary": "走近附魔台时浮现魔法阵。"
+  },
+  {
+    "id": "meEXwbr9",
+    "title": "塑料材质（Plastic Texture Pack）",
+    "summary": "移植旧主机版材质，用简洁明亮的色彩重绘世界。"
+  },
+  {
+    "id": "E6UMWeLX",
+    "title": "生动动画玩家表情联动（Fresh Animations: Player Extension + Just Expressions）",
+    "summary": "把玩家眼神动画加入生动动画的玩家扩展。"
+  },
+  {
+    "id": "HtIrK6OV",
+    "title": "可堆叠床铺（Dimanic Beds）",
+    "summary": "让床铺能够上下堆叠，无需额外模组。"
+  },
+  {
+    "id": "NLiFCR9U",
+    "title": "带轮矿车（Minecarts with Wheels）",
+    "summary": "为矿车装上会随行驶转动的车轮。"
+  },
+  {
+    "id": "elBxAvkW",
+    "title": "立体药水（Just 3D Potions (Punchy!)）",
+    "summary": "用立体模型重绘药水瓶，兼容 Punchy。"
+  },
+  {
+    "id": "xGCng9FL",
+    "title": "机械动力风格汤姆存储（Tom's Create Storage）",
+    "summary": "为汤姆的简易存储加入机械动力风格的材质。"
+  },
+  {
+    "id": "ulXVKXEC",
+    "title": "画笔与果汁（Brush & Juice）",
+    "summary": "小幅重绘部分原版美术素材。"
+  },
+  {
+    "id": "fJhp04UU",
+    "title": "闪亮爱心（Shiny Hearts）",
+    "summary": "重新设计生命值爱心和快捷栏附近的其他图标。"
+  },
+  {
+    "id": "TH8apR8i",
+    "title": "宝可梦之笛（Josh's Poké Flute Pack）",
+    "summary": "将山羊角换成宝可梦之笛，并把部分物品改成宝可梦道具。"
+  },
+  {
+    "id": "koLlIzIB",
+    "title": "鲜活种子（Fresh Seeds）",
+    "summary": "还原动作与物品资源包中的成捆种子模型。"
+  },
+  {
+    "id": "VKjO2iCN",
+    "title": "奥德赛方可梦（OdysseyMons）",
+    "summary": "为方可梦补充本体尚未收录的宝可梦。"
+  },
+  {
+    "id": "YSIJ1xkc",
+    "title": "日光束（Sunbathing Godrays）",
+    "summary": "加入穿透空气的光束效果，需要 Polytone。"
+  },
+  {
+    "id": "cKEeKGdn",
+    "title": "阿尔达建筑材质（ArdaCraft Resource Pack）",
+    "summary": "为 ArdaCraft 服务器提供专用材质，加入服务器需相应整合包。"
+  },
+  {
+    "id": "bYcjtBki",
+    "title": "生物木箱（Mob Crates）",
+    "summary": "把刷怪蛋换成装着相应生物的小木箱。"
+  },
+  {
+    "id": "J4cajZTT",
+    "title": "现代建筑写实材质（ModernArch）",
+    "summary": "为现代建筑提供写实纹理，保留原版材质特征。"
+  },
+  {
+    "id": "E8fGzGhh",
+    "title": "像素立体材质（Pixlli）",
+    "summary": "通过物理渲染和视差映射丰富原版材质细节。"
+  },
+  {
+    "id": "yj9xk24R",
+    "title": "机械动力风格方可梦（CreateMon）",
+    "summary": "重绘方可梦方块，使其与机械动力搭配更协调。"
+  },
+  {
+    "id": "Zh8BOL1z",
+    "title": "北极星挥剑动画（Polaris animation for punchy）",
+    "summary": "通过 Punchy 让剑拥有类似北极星武器的动作效果。"
+  },
+  {
+    "id": "8AHmDjhZ",
+    "title": "诡异乐师（Tax' Creepy Musician）",
+    "summary": "把游戏背景音乐换成营造惊悚氛围的曲目。"
+  },
+  {
+    "id": "mCWkcgGk",
+    "title": "高清原版日月（Default HD Sun and Moon）",
+    "summary": "用高清材质重绘原版风格的太阳和月亮。"
+  },
+  {
+    "id": "sNfe5Lxl",
+    "title": "武器与工具焕新（Fresh Weapons & Tools）",
+    "summary": "按不同材料为原版风格的武器和工具补充专属细节。"
+  },
+  {
+    "id": "Gdq9dXUk",
+    "title": "光影重塑（ReShaded）",
+    "summary": "无需额外模组即可添加光影效果，支持原版和钠等环境。"
+  },
+  {
+    "id": "Z6cnZeGU",
+    "title": "旅行者维度标题（Visual Traveler's Titles）",
+    "summary": "进入不同维度时显示醒目的地点标题。"
+  },
+  {
+    "id": "TghJ0CEU",
+    "title": "玩家动作增强（Better Animations）",
+    "summary": "全面调整玩家动画，让角色动作更自然。"
+  },
+  {
+    "id": "uJC1fwNH",
+    "title": "盔甲大翻新（Armory Conglomery）",
+    "summary": "为盔甲换上全新的外观设计。"
+  },
+  {
+    "id": "8d8M3Qoz",
+    "title": "自然世界增强（Nature X (Resource Pack)）",
+    "summary": "丰富自然环境细节，让世界显得更加生机勃勃。"
+  },
+  {
+    "id": "QaStitHg",
+    "title": "葡园物语巴西葡萄牙语包（[Let's Do] Vinery PT-BR Translation (Unofficial)）",
+    "summary": "为葡园物语模组提供非官方巴西葡萄牙语翻译。"
+  },
+  {
+    "id": "sMJRdGt5",
+    "title": "法术之刃巴西葡萄牙语包（Spellblades and Such (Spell Engine) PT-BR Translation (Unofficia）",
+    "summary": "为法术之刃模组提供非官方巴西葡萄牙语翻译。"
+  }
+]
