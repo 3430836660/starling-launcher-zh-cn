@@ -138,7 +138,7 @@ pub unsafe extern "C" fn description_lines(project:P, original:P, len:usize,
     // The upstream enrichment worker can prepend per-project trust and
     // permission information. Keep this outside the ZIP.
     let mut notice_buf = MaybeUninit::<[u8;8192]>::uninit();
-    if at(original,len,b"Made by ") {
+    if *project.add(0xf8) == 2 && at(original,len,b"Made by ") {
         let mut k=0;
         while k+1<len && k<4096 {
             if *original.add(k)==10 && *original.add(k+1)==10 {break;}

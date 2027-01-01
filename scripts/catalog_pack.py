@@ -10,23 +10,38 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def attach_details(rows, path):
+    details = json.loads(path.read_text(encoding="utf8"))
+    missing = {row["id"] for row in rows} - details.keys()
+    if missing:
+        raise ValueError(("missing description", sorted(missing)))
+    for row in rows:
+        detail = details[row["id"]]
+        if not isinstance(detail, str):
+            raise ValueError(("description", row["id"]))
+        body = detail.strip()
+        if not body or len(body.encode("utf8")) > 24576 or any(
+                c != "\n" and (unicodedata.category(c) in ("Cc", "Cf", "Cs") or c == "�")
+                for c in body):
+            raise ValueError(("description", row["id"]))
+        row["description"] = body
+
+
 def build(source, dest, version=1, date="2026-12-29", resources=None):
     if type(version) is not int or not 1 <= version <= 2147483647:
         raise ValueError("Expected a positive 32-bit catalog version")
     rows = json.loads(source.read_text(encoding="utf-8"))
     if version >= 3:
-        details = json.loads((source.parent / "mod-details.zh-cn.json").read_text(encoding="utf8"))
-        for row in rows:
-            body = details[row["id"]].strip()
-            if not body or len(body.encode("utf8")) > 24576 or any(
-                    c != "\n" and (unicodedata.category(c) in ("Cc", "Cf") or c == "�")
-                    for c in body):
-                raise ValueError(("description", row["id"]))
-            row["description"] = body
+        attach_details(rows, source.parent / "mod-details.zh-cn.json")
+    if version >= 4 and resources is None:
+        resources = source.parent / "resources.zh-cn.json"
     if resources is not None:
         if version < 2:
             raise ValueError("Resource packs require catalog version 2 or later")
-        for pack in json.loads(resources.read_text(encoding="utf-8")):
+        packs = json.loads(resources.read_text(encoding="utf-8"))
+        if version >= 4:
+            attach_details(packs, resources.parent / "resource-details.zh-cn.json")
+        for pack in packs:
             # Original v35 expects an ASCII lowercase mod field on every row.
             # Encode the case-sensitive project ID losslessly for old readers.
             # The resource-aware build keys these rows by the actual project ID.

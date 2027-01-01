@@ -11,6 +11,7 @@ from elftools.elf.elffile import ELFFile
 from fonts import align
 import mod_compat
 import mirror
+import settings_glyphs
 
 BASE = Path(__file__).resolve().parents[1]
 # Entry arguments for the two 0.9.4 Ui implementations. The argument after
@@ -41,13 +42,13 @@ def table(pairs):
     return data
 
 
-def compile_ui(pairs):
+def compile_ui(pairs, glyphs):
     # Statically link the no_std Rust source. The result has no interpreter,
     # system imports or dynamic relocations. Scratch space is per call.
     tc = Path(os.environ["STARLING_RUST"])
     rust = tc / "bin/rustc.exe"
     lld = tc / "lib/rustlib/x86_64-pc-windows-msvc/bin/rust-lld.exe"
-    asm = mod_compat.ASM + mirror.ASM
+    asm = mod_compat.ASM + mirror.ASM + settings_glyphs.assembly(glyphs)
     for i, (_, r, original) in enumerate(UI):
         asm += f"""
         .balign 16
@@ -149,8 +150,8 @@ def branch(pc, to):
     return 0x14000000 | ((delta // 4) & 0x3FFFFFF)
 
 
-def apply(data, pairs):
-    obj, sym = compile_ui(pairs)
+def apply(data, pairs, glyphs):
+    obj, sym = compile_ui(pairs, glyphs)
     hdr = 64 + 9 * 56
     h = list(struct.unpack_from("<IIQQQQQQ", data, hdr))
     assert h[:2] == [1, 4] and h[2] + h[5] == len(data)
@@ -158,6 +159,7 @@ def apply(data, pairs):
     va = start - h[2] + h[3]
     mod_compat.apply(data, obj, sym, va, branch)
     mirror.apply(data, obj, sym, va, branch)
+    settings_glyphs.apply(data, obj, sym, va, branch)
     for i, (pc, reg, prologue) in enumerate(UI):
         pos = pc - 0x4000
         old = struct.unpack_from("<I", data, pos)[0]

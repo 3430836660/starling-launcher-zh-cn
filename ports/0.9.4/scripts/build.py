@@ -9,6 +9,7 @@ import zipfile
 from pathlib import Path
 
 import controls
+import recovery
 from resources import HOST, ROOT, android_strings, libraries, lowbudget
 from runtime import build_zip
 
@@ -24,6 +25,20 @@ SMALI = os.pathsep.join(map(str, sorted(Path(os.environ["SMALI_HOME"]).glob("*.j
 
 def run(*args):
     subprocess.run(args, check=True)
+
+
+def opt_out_of_official_updates(code):
+    """The independently signed Chinese APK cannot install official releases over itself."""
+    # 0.9.4 poll_update_offer uses the second app_version() field to opt in.
+    # Keep versionName(), Android flags and the two Chinese update checks intact.
+    declaration = ".method public releaseBuild()Z\n"
+    if code.count(declaration) != 1:
+        raise ValueError("Expected StarlingActivity.releaseBuild()Z")
+    before, body = code.split(declaration)
+    method, end, after = body.partition(".end method")
+    if not end or ".method " in method or "and-int/lit8 v0, v0, 0x2" not in method:
+        raise ValueError("Unexpected official update eligibility check")
+    return before + declaration + "    .registers 2\n    const/4 v0, 0x0\n    return v0\n" + end + after
 
 
 def assemble(apk, tmp):
@@ -84,6 +99,7 @@ def assemble(apk, tmp):
         dest.write_bytes(component.read_bytes())
     activity = source / PACKAGE / "StarlingActivity.smali"
     code = activity.read_text(encoding="utf8")
+    code = opt_out_of_official_updates(code)
     marker = ".method protected onCreate(Landroid/os/Bundle;)V\n    .registers 5\n"
     if code.count(marker) != 1:
         raise ValueError("Unexpected StarlingActivity source")
@@ -119,6 +135,7 @@ def assemble(apk, tmp):
     :starling_original_result
 """)
     activity.write_text(code.replace(marker, marker + startup), encoding="utf8")
+    recovery.attach(source / PACKAGE, PACKAGE)
     run(
         "java",
         "-cp",

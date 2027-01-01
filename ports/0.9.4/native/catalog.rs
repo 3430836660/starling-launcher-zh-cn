@@ -10,9 +10,6 @@ pub unsafe extern "C" fn catalog_label(
     if field == 8 {
         return super::detail::meta(text, size, buffer);
     }
-    if (field == 6 || field == 7) && (project.is_null() || *project.add(0xf8) != 2) {
-        return original;
-    }
     if project.is_null() || text.is_null() || (size > 8192 && field != 7) {
         return original;
     }
@@ -25,8 +22,11 @@ pub unsafe extern "C" fn catalog_label(
     // The pinned launcher layout has SourceId and Kind after downloads.
     // Modrinth resource packs (both discriminants zero) use case-sensitive
     // project IDs. Keep the original mod namespace and ignore shaders.
-    let resource = field < 2 && *project.add(0xf8) == 0 && *project.add(0xf9) == 0;
-    if field < 2 && *project.add(0xf8) == 0 && !resource {
+    let modal = field == 6 || field == 7;
+    let source = if field < 2 || modal { *project.add(0xf8) } else { 2 };
+    let resource = (field < 2 || modal) && source == 0 && *project.add(0xf9) == 0;
+    // Only Modrinth resource packs and Sunrise mods have detail dictionaries.
+    if !resource && ((modal && source != 2) || (field < 2 && source == 0)) {
         return original;
     }
     if resource && len != 8 {
@@ -66,6 +66,8 @@ pub unsafe extern "C" fn catalog_label(
     }
     let index = match field {
         0 | 1 if resource => 4 + field,
+        6 if resource => 6,
+        7 if resource => 8,
         0 | 6 => 0,
         7 => 7,
         2 if input.ends_with(b" (native mod)") => 2,

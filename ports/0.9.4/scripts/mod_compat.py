@@ -4,6 +4,8 @@ import struct
 SITES = {
     # newest: return Ok, before releasing the built-source set.
     0x5840060: (0x92800008, "game33"),
+    # Show a loading state before the native build index network lookup.
+    0x6249CA0: (0x9100E3E8, "picker_loading"),
     # Launcher install: newest has returned, before the stock result check.
     0x6249D0C: (0xF9438BE8, "launcher33"),
     # compile_from_store: after committing native-libs, or dropping a failed request.
@@ -12,6 +14,7 @@ SITES = {
 }
 LINKS = {
     "game_done33": 0x58400E8,
+    "picker_lookup": 0x6249CA4,
     "launcher_done33": 0x6249D10,
     "success_done33": 0x5141EDC,
     "failure_done33": 0x5142194,
@@ -132,7 +135,24 @@ def notice_wrappers():
     return code
 
 
-ASM = catalog_assembly() + launcher_cards() + notice_wrappers() + """
+# Only the subtitle below Starling in launcher_pages. Replace the borrowed
+# slice before the original width fitting, leaving self.app_version intact.
+HEADER = "0.9.4 · 小白汉化版".encode("utf-8")
+SITES[0x61B033C] = (0xF95F2A89, "header94")
+LINKS["header_done94"] = 0x61B0340
+HEADER_ASM = f"""
+.balign 4
+.global header94
+header94:
+    adr x9, header_text94
+    mov x8, #{len(HEADER)}
+    b header_done94
+header_text94:
+    .byte {",".join(str(value) for value in HEADER)}
+.balign 4
+"""
+
+ASM = catalog_assembly() + HEADER_ASM + launcher_cards() + notice_wrappers() + """
 .text
 .global modal_description
 modal_description:
@@ -168,21 +188,28 @@ game33:
     mov x2,x26
     mov x3,sp
     mov x4,x19
+    mov w5,#0
     bl choose33
     b game_done33
 
+.global picker_loading
+picker_loading:
+    mov x0,x22
+    bl loading33
+    add x8,sp,#0x38
+    b picker_lookup
+
 .global launcher33
 launcher33:
-    ldr x8,[sp,#0x710]
-    cmn x8,#1
-    b.ne launcher_restore33
     add x0,x25,#0x10
     mov x1,x22
-    ldr x2,[sp,#0x718]
     add x3,sp,#0x38
     add x4,sp,#0x710
+    ldp x8,x2,[x4]
+    cmn x8,#1
+    csel x2,x2,xzr,eq
+    mov w5,#1
     bl choose33
-launcher_restore33:
     ldr x8,[sp,#0x710]
     b launcher_done33
 

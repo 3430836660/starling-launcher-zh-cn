@@ -95,8 +95,13 @@ pub unsafe extern "C" fn translate(p: *const u8, n: usize, out: *mut u8, font_si
         return z;
     }
     if t.ends_with(b")") {
+        // The details view only knows the newest release. The actual file
+        // is chosen from the signed registry in the version picker.
+        if t.starts_with(b"Download Mods (") {
+            let label = "选择版本并下载";
+            return Text(label.as_ptr(), label.len());
+        }
         for (label, zh) in [
-            ("Download Mods (", "下载模组（"),
             ("Download Resource packs (", "下载资源包（"),
             ("Download Shader packs (", "下载光影包（"),
             ("Enable Built-in (", "启用内置模组（"),

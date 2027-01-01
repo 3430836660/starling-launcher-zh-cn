@@ -45,10 +45,13 @@ public final class CatalogPack {
     private final int version;
     private final Map<String, byte[]> descriptions = new HashMap<>();
 
+    private final Map<String, byte[]> resourceDescriptions = new HashMap<>();
+
     private String description() {
         return "翻译包 v" + version + "，含 " + entries.size() + " 个模组"
                 + (descriptions.isEmpty() ? "" : "（含 " + descriptions.size() + " 份详情）")
-                + (resources.isEmpty() ? "" : "、" + resources.size() + " 个资源包");
+                + (resources.isEmpty() ? "" : "、" + resources.size() + " 个资源包")
+                + (resourceDescriptions.isEmpty() ? "" : "（含 " + resourceDescriptions.size() + " 份详情）");
     }
 
     static byte[] read(InputStream stream, int limit) throws IOException {
@@ -106,13 +109,6 @@ public final class CatalogPack {
                     !id.matches("[a-z0-9_]{1,64}") ||
                     (title.isEmpty() && summary.isEmpty())) throw new IOException("条目错误");
             Object kind = row.opt("kind");
-            if ("resourcepack".equals(kind)) {
-                resources.put(project, new byte[][] {
-                    title.getBytes(StandardCharsets.UTF_8), summary.getBytes(StandardCharsets.UTF_8)
-                });
-                continue;
-            }
-            if (kind != null && !"mod".equals(kind)) throw new IOException("未知项目类型");
             // Details are optional for older ZIPs. Only line feeds are allowed
             // as controls. Limit individual bodies to the native scratch space.
             byte[] body = null;
@@ -132,6 +128,14 @@ public final class CatalogPack {
                 body = detail.getBytes(StandardCharsets.UTF_8);
                 if (body.length > 24576) throw new IOException("正文过长");
             }
+            if ("resourcepack".equals(kind)) {
+                if (body != null) resourceDescriptions.put(project, body);
+                resources.put(project, new byte[][] {
+                    title.getBytes(StandardCharsets.UTF_8), summary.getBytes(StandardCharsets.UTF_8)
+                });
+                continue;
+            }
+            if (kind != null && !"mod".equals(kind)) throw new IOException("未知项目类型");
             // Match Starling 0.9.3 from_v2: the first project owns a shared slot.
             if (entries.containsKey(id)) continue;
             if (body != null) descriptions.put(id,body);
@@ -163,8 +167,20 @@ public final class CatalogPack {
     }
 
     // Called synchronously by the two UI renderers. No disk access on this path.
+    static String modTitle(String id, String fallback) {
+        CatalogPack pack = active;
+        byte[][] row = pack == null ? null : pack.entries.get(id);
+        return row == null || row[0].length == 0 ? fallback : new String(row[0], StandardCharsets.UTF_8);
+    }
+
     static byte[] lookup(String id, int field) {
         CatalogPack pack = active;
+        // Detail lookups do not signal a visible list or open the import button.
+        if (field == 8) return pack == null ? null : pack.resourceDescriptions.get(id);
+        if (field == 6) {
+            byte[][] row = pack == null ? null : pack.resources.get(id);
+            return row == null || row[0].length == 0 ? null : row[0];
+        }
         if (field == 7) return pack == null ? null : pack.descriptions.get(id);
         // Fields 4/5 are Modrinth titles and summaries. The two catalogs
         // have separate lookup maps even when the ID strings happen to match.

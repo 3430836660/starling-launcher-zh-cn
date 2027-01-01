@@ -13,8 +13,10 @@ import java.util.Set;
 /** Pure policy. A record is advice only, never a source of package URLs. */
 final class ModPolicy {
   static final String BUILD = "e8f7d1528fd3384287110e52b62f770e0bae0df6";
-  static final int LIVE = 3, PREVIOUS = 2, UNKNOWN = 1, FAILED = 0;
+  static final int CONTENT = 4, LIVE = 3, PREVIOUS = 2, UNKNOWN = 1, FAILED = 0;
   final Map<String, Integer> records = new HashMap<>();
+
+  ModPolicy() {}
 
   ModPolicy(Reader raw) throws IOException {
     BufferedReader input = new BufferedReader(raw);
@@ -38,7 +40,8 @@ final class ModPolicy {
 
     String label() {
       switch (status) {
-        case LIVE: return "当前版本已有编译包";
+        case CONTENT: return "内容模组 · 无需原生编译";
+        case LIVE: return "已有适用的编译包";
         case PREVIOUS: return "曾编译通过，当前未确认";
         case FAILED: return "有编译失败记录";
         default: return "兼容性未知";
@@ -48,13 +51,19 @@ final class ModPolicy {
 
   // The caller supplies the catalog order (newest first), with withdrawn builds removed.
   ArrayList<Choice> candidates(String payload) {
+    return candidates(payload, false);
+  }
+
+  ArrayList<Choice> candidates(String payload, boolean content) {
     ArrayList<Choice> result = new ArrayList<>();
     String[] lines = payload.split("\n");
     for (int i = 1; i < lines.length; i++) {
       String[] parts = lines[i].split(" ");
-      if (parts.length != 3 || !parts[1].matches("[a-f0-9]{64}"))
+      if (parts.length != 3 || parts[0].isEmpty() || !parts[1].matches("[a-fA-F0-9]{64}")
+          || !("0".equals(parts[2]) || "1".equals(parts[2])))
         throw new IllegalArgumentException("Bad catalog row");
-      int status = "1".equals(parts[2]) ? LIVE : records.getOrDefault(parts[1], UNKNOWN);
+      int status = content ? CONTENT : "1".equals(parts[2]) ? LIVE
+          : records.getOrDefault(parts[1].toLowerCase(java.util.Locale.ROOT), UNKNOWN);
       result.add(new Choice(i - 1, parts[0], status));
     }
     result.sort((a, b) -> Integer.compare(b.status, a.status));

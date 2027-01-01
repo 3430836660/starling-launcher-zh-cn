@@ -7,6 +7,7 @@ import zipfile
 from pathlib import Path
 
 import display
+import settings_glyphs
 from fonts import relocate_font
 from fontTools.ttLib import TTFont
 
@@ -15,6 +16,7 @@ HOST = "lib/arm64-v8a/libsunrise_mod_host.so"
 ANDROID = "lib/arm64-v8a/libsunrise_android.so"
 LANGUAGE = 0x1A9EAB2
 HOST_LOCALE = (0x1DA01A4, 0x1DA7229)
+HOST_ENGLISH = (0x1DA722A, 0x1DB1677)
 ANDROID_LOCALE = (0x1A5565, 0x1AB8C2)
 
 
@@ -39,6 +41,13 @@ def update_locale(data, bounds, name, padding=b" "):
     original = json.loads(data[start:end])
     translations = dictionary(name)
     unknown = translations.keys() - original.keys()
+    if name == "sunrise":
+        # Some 0.9.4 settings have only an English fallback in the upstream APK.
+        english = json.loads(data[slice(*HOST_ENGLISH)])
+        unknown -= english.keys()
+        for key, value in translations.items():
+            if key in english and english[key].count("%s") != value.count("%s"):
+                raise ValueError(f"{name}: mismatched placeholders for {key}")
     if name == "platform":
         unknown -= {"Back", "Catalog", "Open Folder", "starling.restart.native_mods"}
     if unknown:
@@ -50,6 +59,7 @@ def update_locale(data, bounds, name, padding=b" "):
             f"{name}: locale too large by {len(compact) - (end - start)} bytes"
         )
     data[start:end] = compact.ljust(end - start, padding)
+    return original
 
 
 def libraries(apk, font_path):
@@ -67,12 +77,12 @@ def libraries(apk, font_path):
         raise ValueError(f"Missing glyphs: {sorted(missing)}")
     host = relocate_font(bytearray(apk.read(HOST)), font)
     platform = bytearray(apk.read(ANDROID))
-    update_locale(host, HOST_LOCALE, "sunrise")
-    update_locale(platform, ANDROID_LOCALE, "platform", b"\n")
+    game = update_locale(host, HOST_LOCALE, "sunrise")
+    android = update_locale(platform, ANDROID_LOCALE, "platform", b"\n")
     if host[LANGUAGE : LANGUAGE + 5] != b"en_us":
         raise ValueError("Unexpected default language")
     host[LANGUAGE : LANGUAGE + 5] = b"zh_cn"
-    display.apply(host, strings)
+    display.apply(host, strings, settings_glyphs.characters(game, android))
     return {HOST: host, ANDROID: platform}
 
 

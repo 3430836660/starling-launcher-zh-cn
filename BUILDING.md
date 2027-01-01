@@ -1,4 +1,4 @@
-# 在 Windows 上构建 Starling 0.9.4 汉化 v36
+# 在 Windows 上构建 Starling 0.9.4 汉化 v37
 
 从仓库根目录运行下列命令。当前版本的工作目录是 `ports/0.9.4`，根目录的 `scripts/build.py` 留给 0.9.3。不要跨版本混用 APK、原生库或偏移表。
 
@@ -27,7 +27,7 @@ $env:SMALI_HOME = "$PWD\inputs\smali"
 | NotoSansSC-source.ttf | [Noto Sans SC](https://github.com/google/fonts/tree/main/ofl/notosanssc) 的静态简体中文 TTF，重命名为左侧文件名 |
 | bedrock_touch.rs | [Starling 0.9.4 触控图标定义](https://github.com/starling-client/starling/blob/v0.9.4/crates/sunrise-client/src/bedrock_touch.rs) |
 
-v36 构建所用字体 SHA-256 为 `af08db57389a5c07c664c731fbe204949f0abce3256f95fda378576160df25c5`。其他版本的字形和排版可能不同，构建时会检查启动器词表的字形覆盖。
+v37 构建所用字体 SHA-256 为 `af08db57389a5c07c664c731fbe204949f0abce3256f95fda378576160df25c5`。其他版本的字形和排版可能不同，构建时会检查启动器词表的字形覆盖。
 
 ## 3. 构建 APK
 
@@ -39,15 +39,15 @@ py -3.13 ports/0.9.4/scripts/build.py
 
 第二套按钮复用已下载的文件，并按官方 APK 的第二份清单再次校验 Git 对象摘要。构建时通过 JDK 运行 ports/0.9.4/scripts/BuildTouch.java，生成普通和按下两种状态的图标。相关声明见 ports/0.9.4/licenses/SUNRISE.txt。
 
-默认输出为 `ports/0.9.4/dist/Starling-0.9.4-zh-v36-unsigned.apk`。已有同名文件时构建会停止，可设置 `STARLING_OUTPUT` 指向新目录。构建脚本校验官方 APK、主库和 Java 运行包的摘要。请勿添加 Python 的 `-O` 参数。
+默认输出为 `ports/0.9.4/dist/Starling-0.9.4-zh-v37-unsigned.apk`。已有同名文件时构建会停止，可设置 `STARLING_OUTPUT` 指向新目录。构建脚本校验官方 APK、主库和 Java 运行包的摘要。请勿添加 Python 的 `-O` 参数。
 
 未签名的 APK 不能直接安装。可在构建前将 `STARLING_KEYSTORE` 指向自己的密钥库，由 apksigner 交互读取密码。自行签名的包无法覆盖证书不同的已安装版本。请勿将签名材料或密码提交到 Git。
 
-## 4. 维护 v36
+## 4. 维护 v37
 
 - 编辑 `ports/0.9.4/i18n/launcher.json` 维护界面词表。动态提示见 `ports/0.9.4/native/`。独立翻译包的打包命令见[首页](README.md)。
 - 汉化修订号使用 `ports/0.9.4/android/UpdateChecker.java` 的 LOCAL_VERSION。自建发行渠道请替换更新地址、镜像服务和下载链接。
-- 签名和安装前后的核对项目见[测试交接](ports/0.9.4/测试交接.md)。
+- 签名和安装前后的核对项目见[测试交接](ports/0.9.4/v37-测试交接.md)。
 
 ## 5. 历史版本维护（仅 0.9.3）
 

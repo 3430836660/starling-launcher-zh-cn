@@ -1,33 +1,38 @@
 # Starling 启动器 · 第三方简体中文版
 
-**Starling 0.9.4 · 汉化 v36 · 翻译包 v3 · Android 8.0 及以上，ARM64**
+**Starling 0.9.4 · 小白汉化版 v37 · 翻译包 v4 · Android 8.0 及以上，ARM64**
 
 这是面向《我的世界》Java 版玩家的 Starling 启动器汉化工程。仓库提供汉化层源码、翻译词表和构建工具。构建时需要自行准备官方 APK、字体和 Java 运行包。
 
-[当前版本源码](ports/0.9.4/) · [构建指南](BUILDING.md) · [测试交接](ports/0.9.4/测试交接.md) · [官方项目](https://github.com/starling-client/starling/tree/v0.9.4)
+[当前版本源码](ports/0.9.4/) · [构建指南](BUILDING.md) · [测试交接](ports/0.9.4/v37-测试交接.md) · [官方项目](https://github.com/starling-client/starling/tree/v0.9.4)
 
-## 从 v34 升级
+## 从 v36 升级
 
-同签名的汉化 v34 可以直接覆盖安装 v36。请先备份存档，保留原应用。官方英文版签名不同，无法直接覆盖。APK 和翻译包通过 [QQ 频道](https://pd.qq.com/s/ggff4k4xun?b=9) 分发，本仓库不存放安装包。
+同签名的汉化 v36 可以直接覆盖安装 v37。请先备份存档，保留原应用。官方英文版签名不同，无法直接覆盖。APK 和翻译包通过 [QQ 频道](https://pd.qq.com/s/ggff4k4xun?b=9) 分发，本仓库不存放安装包。
 
-- **模组下载**　目录和符合许可条件的模组优先从国内镜像获取。镜像未命中时会尝试原下载地址，文件仍由启动器校验。
+- **模组下载**　先选择版本并确认，再下载。符合许可条件的模组优先从国内镜像获取，文件仍由启动器校验。
+- **崩溃恢复**　检测到异常退出后，可查看恢复提示，必要时一键停用所有模组、资源包和光影。
 - **模组编译**　优先复用可用的编译结果，减少重复等待。首次编译仍需时间，模组之间的兼容性取决于版本和依赖。
-- **翻译包**　支持模组名称、简介、详情正文和资源包列表翻译。安装翻译包后，有新版时可按提示前往 QQ 频道下载。
+- **翻译包**　支持模组和资源包的名称、简介与详情正文翻译。安装翻译包后，有新版时可按提示前往 QQ 频道下载。
 - **官方公告**　在「开始游戏」页点击「公告」查看历史消息。已翻译当前公告，未收录的消息保留原文。
 
-其他游戏资源、部分模组、资源包和光影仍可能访问原站。各项运行验证见[测试交接](ports/0.9.4/测试交接.md)。
+其他游戏资源、部分模组、资源包和光影仍可能访问原站。各项运行验证见[测试交接](ports/0.9.4/v37-测试交接.md)。
 
 ## 导入翻译包
 
-在「模组」或「资源包」页选择「导入翻译包 → 选择 ZIP」，打开 `Starling-Mods-zh-v3.zip`，无需解压。已导入 v3 的用户可继续使用。再次打开导入菜单即可切换翻译包或恢复原文。
+请先覆盖安装小白汉化版 v37，再导入 v4。此前发布的 v36 即使导入 v4，也无法显示资源包的中文详细介绍。
 
-v3 按 161 个目录项目编写，合并重复的内部 ID 后有 156 份模组详情，另收录 300 个资源包的列表译文。搜索保留原目录关键词，未收录的内容按原文显示。翻译包不改动模组内的游戏语言文件。
+在「模组」或「资源包」页选择「导入翻译包 → 选择 ZIP」，打开 `Starling-Mods-zh-v4.zip`，无需解压。已有 v3 可直接换包。再次打开导入菜单即可切换翻译包或恢复原文。
+
+v4 按 161 个目录项目编写，合并重复的内部 ID 后有 156 份模组详情，另收录 300 个资源包的名称、短简介和[中文详情](i18n/resource-details.zh-cn.json)。搜索保留原目录关键词，未收录的内容按原文显示。翻译包不改动模组内的游戏语言文件。
+
+[翻译包 v4 测试交接](ports/0.9.4/翻译包-v4-测试交接.md)
 
 ## 维护源码
 
 | 目录 | 作用 |
 | --- | --- |
-| [ports/0.9.4](ports/0.9.4/) | 当前 v36 的 Android 组件、Rust 显示层、界面词表和打包脚本 |
+| [ports/0.9.4](ports/0.9.4/) | 当前 v37 的 Android 组件、Rust 显示层、界面词表和打包脚本 |
 | [ports/0.9.4/version.json](ports/0.9.4/version.json) | 汉化更新提示文件，版本号独立于 Android 版本码 |
 | [i18n](i18n/) 与 [scripts/catalog_pack.py](scripts/catalog_pack.py) | 生成独立翻译包用的模组和资源包词表、打包工具 |
 | [android](android/)、[native](native/)、[scripts](scripts/) 与 [tests](tests/) | 保留 0.9.3 适配和相关测试，根目录的 APK 构建命令对应旧版 |
@@ -35,10 +40,11 @@ v3 按 161 个目录项目编写，合并重复的内部 ID 后有 156 份模组
 在仓库根目录生成翻译包及其更新文件。修改译文时保留项目 ID、模组内部 ID、配置名和指令。
 
 ```powershell
-py -3.13 scripts/catalog_pack.py --version 3 --date 2026-12-29 --out dist/catalog-v3 --note "新增模组详情正文和资源包列表翻译。请下载翻译包 v3 后直接导入 ZIP。"
+$note = (Get-Content -Raw -Encoding UTF8 ports/0.9.4/catalog-version.json | ConvertFrom-Json).note
+py -3.13 scripts/catalog_pack.py --version 4 --date 2026-12-31 --out dist/catalog-v4 --note $note
 ```
 
-先发布 ZIP，再更新翻译包的 `catalog-version.json`。仅升级启动器时使用 `version.json`，无需改动翻译包版本。
+先在 QQ 频道发布配套 APK 和 ZIP，再将 [version.json](ports/0.9.4/version.json) 和 [catalog-version.json](ports/0.9.4/catalog-version.json) 上传到网站的 /starling/ 目录。详见 [v37 测试交接](ports/0.9.4/v37-测试交接.md)。
 
 <details>
 <summary>0.9.3 历史版本说明</summary>

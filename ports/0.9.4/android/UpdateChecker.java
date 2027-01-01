@@ -21,7 +21,7 @@ public final class UpdateChecker {
   private static final String TAG = "StarlingZHUpdate";
 
   /** 当前内置汉化版本码（每次发布递增） */
-  public static final int LOCAL_VERSION = 36;
+  public static final int LOCAL_VERSION = 37;
   /** 版本信息 JSON 的正式地址 */
   public static final String VERSION_URL = "https://tailamods.cn/starling/version.json";
   /** 兜底跳转链接（version.json 里没带 url 时使用） */
